@@ -2,7 +2,7 @@
 title: "Seashell Hotel"
 slug: seashell-hotel
 year: "2021"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "Architecture Design"
 image: "assets/img/portfolio/kish/kishthumb.jpg"
 image_width: 836

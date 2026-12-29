@@ -2,7 +2,7 @@
 title: "Ferdowsi University of Mashhad Campus Masterplan"
 slug: ferdowsi-university
 year: "2013"
-discipline: "Urban design"
+disciplines: [Urban Design]
 subtitle: "FUCMP office"
 image: "assets/img/portfolio/fucmp/fucmpthumb.jpg"
 image_width: 2362

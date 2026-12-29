@@ -10,7 +10,8 @@
     <script src="{{ '/assets/js/jquery.easing.min.js' | relative_url }}"></script>
     <script src="{{ '/assets/js/agency.min.js' | relative_url }}"></script>
     {% if page.layout == 'home' %}
-    <script src="{{ '/assets/js/portfolio.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script src="{{ '/assets/js/mentors.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script src="{{ '/assets/js/contact_me.js' | relative_url }}"></script>
     {% endif %}
   </body>

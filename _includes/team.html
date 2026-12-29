@@ -1,29 +1,29 @@
 {% assign team = site.data.sitetext[site.locale].team | default: site.data.sitetext.team %}
-<section class="page-section" id="{{ team.section | default: 'team' }}">
+<section class="page-section mentors" id="{{ team.section | default: 'team' }}" aria-labelledby="mentors-heading">
   <div class="container">
-    <div class="text-center">
-      <h2 class="section-heading text-uppercase">{{ team.title | escape }}</h2>
-      <h3 class="section-subheading text-muted">{{ team.text | escape }}</h3>
-    </div>
-    <div class="row justify-content-center">
+    <h2 class="section-heading text-uppercase text-center" id="mentors-heading">{{ team.title | escape }}</h2>
+    <div class="mentor-grid">
       {% for person in team.people %}
-        <div class="col-sm-6 col-lg-3 team-member">
-          <img loading="lazy" decoding="async" class="mx-auto rounded-circle" src="{{ person.image | relative_url }}" alt="">
-          <h4>{{ person.name | escape }}</h4>
-          <p class="text-muted">{{ person.role }}</p>
-          <ul class="list-inline social-buttons">
-            {% for network in person.social %}
-              {% assign domain = network.url | split: '/' | slice: 2 | first | remove_first: 'www.' %}
-              <li class="list-inline-item">
-                <a href="{{ network.url | escape }}" aria-label="{{ person.name | escape }} on {{ domain | escape }}">
-                  <i class="{{ network.icon }}" aria-hidden="true"></i>
-                </a>
-              </li>
-            {% endfor %}
-          </ul>
-        </div>
+        <details class="mentor" name="mentor">
+          <summary>
+            <img loading="lazy" decoding="async" src="{{ person.image | relative_url }}" alt="" width="116" height="116">
+            <span>{{ person.name | escape }}</span>
+          </summary>
+          <div class="mentor-info">
+            <p>{{ person.role }}</p>
+            <ul class="list-inline social-buttons">
+              {% for network in person.social %}
+                {% assign domain = network.url | split: '/' | slice: 2 | first | remove_first: 'www.' %}
+                <li class="list-inline-item">
+                  <a class="mentor-link" href="{{ network.url | escape }}" title="{{ domain | escape }}" aria-label="{{ person.name | escape }} on {{ domain | escape }}">
+                    <i class="{{ network.icon }}" aria-hidden="true"></i>
+                  </a>
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+        </details>
       {% endfor %}
     </div>
-    <div class="large text-muted text-center">{{ team.subtext | markdownify }}</div>
   </div>
 </section>

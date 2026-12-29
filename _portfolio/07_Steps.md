@@ -2,7 +2,7 @@
 title: "The Steps Office"
 slug: the-steps
 year: "2022"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "UARC Architecture Studio"
 image: "assets/img/portfolio/saari/thumbsteps.jpg"
 image_width: 850

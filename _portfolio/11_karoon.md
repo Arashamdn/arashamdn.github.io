@@ -2,7 +2,7 @@
 title: "Karoon Ahvaz Office Building"
 slug: karoon-office-building
 year: "2022"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "UARC Architecture Studio"
 image: "assets/img/portfolio/ahvaz/ext3.jpg"
 image_width: 709

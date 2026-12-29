@@ -2,7 +2,7 @@
 title: "Vozara Tower"
 slug: vozara-tower
 year: "2020–present"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "UARC Office"
 image: "assets/img/portfolio/vozara/vozara thumb.jpg"
 image_width: 1575

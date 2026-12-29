@@ -1,13 +1,22 @@
 {% include nav.html %}
 {% assign header = site.data.sitetext[site.locale].header | default: site.data.sitetext.header %}
 <header class="masthead">
+  <div class="masthead-photo" aria-hidden="true"></div>
   <div class="container">
     <div class="intro-text">
       {% if header.title %}<p class="intro-lead-in">{{ header.title | escape }}</p>{% endif %}
-      <h1 class="intro-heading text-uppercase">{{ header.text | default: site.title | escape }}</h1>
+      <h1 class="intro-heading">{{ header.text | default: site.title | escape }}</h1>
       {% if header.button %}
-        <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="{{ header.buttonlink | escape }}">{{ header.button | escape }}</a>
+        <a class="btn btn-primary js-scroll-trigger" href="{{ header.buttonlink | escape }}">{{ header.button | escape }} <i class="fas fa-arrow-down" aria-hidden="true"></i></a>
       {% endif %}
     </div>
+    {% assign tower = site.portfolio | where: 'slug', 'twisting-tower' | first %}
+    {% if tower %}
+      <a class="tower-study" href="{{ tower.url | relative_url }}">
+        <img src="{{ '/assets/img/twisting-tower-study.svg' | relative_url }}" width="432" height="103"
+             alt="Seven façade rotations from −90° to +90°, with +60° highlighted">
+        <span>{{ tower.title | escape }} <span class="study-subtitle">Façade rotation study</span> <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+    {% endif %}
   </div>
 </header>

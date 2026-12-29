@@ -2,8 +2,8 @@
 title: "Naami Perfume Shop"
 slug: naami-perfume-shop
 year: "2023"
-discipline: "Interiors"
-subtitle: "In cooperation with Abad Architects"
+disciplines: [Interiors]
+subtitle: "In cooperation with ABaD Architects"
 image: "assets/img/portfolio/naami/thumb.jpg"
 image_width: 1001
 image_height: 1001

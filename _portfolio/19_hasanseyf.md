@@ -2,7 +2,7 @@
 title: "HasanSeyf Tower"
 slug: hasanseyf-tower
 year: "2023"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "Studio Arxe"
 image: "assets/img/portfolio/hasanseyf/hs thumb.jpg"
 image_width: 1134

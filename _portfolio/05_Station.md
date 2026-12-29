@@ -2,7 +2,7 @@
 title: "Station Number 1"
 slug: station-number-1
 year: "2016"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "Bachelor of Architecture Final Design Project"
 image: "assets/img/portfolio/station1/thumb.jpg"
 image_width: 1181

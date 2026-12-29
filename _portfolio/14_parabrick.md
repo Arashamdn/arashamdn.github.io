@@ -2,7 +2,7 @@
 title: "Parametric Brick Wall"
 slug: parametric-brick-wall
 year: "2019"
-discipline: "Research & fabrication"
+disciplines: [Research, Fabrication]
 subtitle: "Computational Design II coursework"
 image: "assets/img/portfolio/parawall/thumb.jpg"
 image_width: 984

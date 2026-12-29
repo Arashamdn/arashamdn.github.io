@@ -16,6 +16,8 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  {% assign asset_version = site.time | date: '%s' %}
+  <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ asset_version }}"></script>
   <meta name="description" content="{{ page.caption.subtitle | default: site.description | escape }}">
   <meta name="author" content="{{ site.author }}">
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" type="image/x-icon" />
@@ -39,7 +41,7 @@
   <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700%7CKaushan+Script%7CDroid+Serif:400,400italic&amp;display=swap" rel="stylesheet">
 
   <!-- Custom styles for this theme -->
-  <link href="{{ '/assets/css/agency.css' | relative_url }}" rel="stylesheet" />
+  <link href="{{ '/assets/css/agency.css' | relative_url }}?v={{ asset_version }}" rel="stylesheet" />
 
   <!-- Page container change top padding when nav shrinks -->
   {% if page.layout == "page" %}

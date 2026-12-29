@@ -1,6 +1,10 @@
 {% assign text = site.data.sitetext[site.locale].portfolio | default: site.data.sitetext.portfolio %}
 {% assign projects = site.portfolio | sort: 'year' | reverse %}
-{% assign disciplines = projects | map: 'discipline' | compact | uniq | sort %}
+{% assign disciplines = '' | split: ',' %}
+{% for project in projects %}
+  {% assign disciplines = disciplines | concat: project.disciplines %}
+{% endfor %}
+{% assign disciplines = disciplines | uniq | sort %}
 <section class="bg-light page-section portfolio" id="{{ text.section | default: 'portfolio' }}" aria-labelledby="portfolio-heading">
   <div class="container">
     <div class="text-center">
@@ -19,7 +23,7 @@
 
     <div class="row">
       {% for project in projects %}
-      <div class="col-lg-4 col-sm-6 portfolio-item" data-discipline="{{ project.discipline | escape }}">
+      <div class="col-lg-4 col-sm-6 portfolio-item" data-disciplines="{{ project.disciplines | jsonify | escape }}">
         <a class="portfolio-link" id="project-{{ project.slug }}" href="{{ project.url | relative_url }}">
           <div class="portfolio-cover">
             <img src="{{ project.caption.thumbnail | default: project.image | relative_url }}" alt="" width="720" height="720" loading="lazy" decoding="async">
@@ -28,7 +32,7 @@
             </span>
           </div>
           <div class="portfolio-caption">
-            <span class="portfolio-meta">{{ project.discipline | escape }} · {{ project.year | escape }}</span>
+            <span class="portfolio-meta">{{ project.disciplines | join: ' & ' | escape }} · {{ project.year | escape }}</span>
             <h3>{{ project.caption.title | default: project.title | escape }}</h3>
             <p class="text-muted">{{ project.caption.subtitle | escape }}</p>
           </div>

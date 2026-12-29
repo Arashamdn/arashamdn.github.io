@@ -7,6 +7,7 @@ layout: default
   <a class="project-back" href="{{ return_url }}"><span aria-hidden="true">←</span> Back to portfolio</a>
   <article>
     <header class="text-center">
+      <p class="project-disciplines">{{ page.disciplines | join: ' & ' | escape }}</p>
       <h1 class="text-uppercase">{{ page.title | escape }}</h1>
       <p class="project-credit text-muted">{{ page.subtitle | escape }}</p>
     </header>

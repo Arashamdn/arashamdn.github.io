@@ -2,7 +2,7 @@
 title: "Golestan University Campus Masterplan"
 slug: golestan-university
 year: "2016"
-discipline: "Urban design"
+disciplines: [Urban Design]
 subtitle: "KCW Office"
 image: "assets/img/portfolio/gucmp/overview.jpg"
 image_width: 1600

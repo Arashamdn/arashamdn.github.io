@@ -2,7 +2,7 @@
 title: "Tajrish Square Reimagined"
 slug: tajrish-square
 year: "2019"
-discipline: "Urban design"
+disciplines: [Urban Design]
 subtitle: "IMA Studio & Kaveh Mehrabani"
 image: "assets/img/portfolio/tajrish/thumbtaj.jpg"
 image_width: 1134

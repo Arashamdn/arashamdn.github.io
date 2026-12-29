@@ -2,7 +2,7 @@
 title: "Sarv Office Building"
 slug: sarv-office-building
 year: "2014–2021"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "Studio IMA"
 image: "assets/img/portfolio/sarv/sarv main.jpg"
 image_width: 1134

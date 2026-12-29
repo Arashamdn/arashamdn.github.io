@@ -2,7 +2,7 @@
 title: "Chintz Plaza"
 slug: chintz-plaza
 year: "2023"
-discipline: "Urban design"
+disciplines: [Architecture, Urban Design]
 subtitle: "Architraz Studio"
 image: "assets/img/portfolio/Chit/chit thumb.jpg"
 image_width: 850

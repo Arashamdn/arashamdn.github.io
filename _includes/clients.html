@@ -1,15 +1,12 @@
 {% assign clients = site.data.sitetext[site.locale].clients | default: site.data.sitetext.clients %}
-<section class="py-5" id="{{ clients.section | default: 'clients' }}">
-  <div class="container">
-    <div class="row justify-content-center" {% if clients.horizontal-scrolling == "yes" %}id="scrolling-clients"{% endif %}>
-      {% for client in clients.list %}
-        <div class="col-md-3 col-sm-6">
-          <a href="{{ client.url | escape }}">
-            <img loading="lazy" decoding="async" class="img-fluid d-block mx-auto" src="{{ client.logo | relative_url }}"
-                 alt="{{ client.title | escape }}" style="max-height: {{ clients.max-height | default: '100px' }}">
-          </a>
-        </div>
-      {% endfor %}
-    </div>
-  </div>
+<section class="container studios" id="{{ clients.section | default: 'clients' }}" aria-label="Studios and organizations">
+  <ul class="studio-row">
+    {% for client in clients.list %}
+      <li>
+        <a href="{{ client.url | escape }}" title="{{ client.title | escape }}">
+          <img loading="lazy" decoding="async" src="{{ client.logo | relative_url }}" width="90" height="90" alt="{{ client.title | escape }}">
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
 </section>

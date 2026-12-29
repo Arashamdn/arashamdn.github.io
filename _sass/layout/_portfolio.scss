@@ -12,15 +12,15 @@
     margin-bottom: 2rem;
     button {
       background: transparent;
-      color: $gray-800;
+      color: var(--text);
       font-size: .9rem;
       font-weight: 600;
       padding: .6rem .9rem;
-      border: 1px solid $gray-400;
+      border: 1px solid var(--line);
       border-radius: .25rem;
       cursor: pointer;
       &:hover {
-        border-color: $gray-800;
+        border-color: var(--text);
       }
       &[aria-pressed="true"] {
         color: $gray-900;
@@ -37,12 +37,12 @@
     height: 100%;
     max-width: 400px;
     margin: auto;
-    background: $white;
-    color: $gray-900;
+    background: var(--surface);
+    color: var(--text);
     text-decoration: none;
     scroll-margin-top: 85px;
     &:focus-visible {
-      outline: 3px solid $gray-900;
+      outline: 3px solid var(--focus);
       outline-offset: 3px;
     }
   }
@@ -54,7 +54,7 @@
       height: auto;
       aspect-ratio: 1;
       object-fit: cover;
-      background: $gray-200;
+      background: var(--surface);
     }
   }
   .portfolio-hover {
@@ -88,7 +88,7 @@
     }
   }
   .portfolio-meta {
-    color: $gray-700;
+    color: var(--muted);
     font-size: .825rem;
     font-weight: 600;
     @include heading-font;
@@ -106,6 +106,12 @@
     line-height: 1.15;
     text-wrap: balance;
   }
+  .project-disciplines {
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: .5rem;
+    @include heading-font;
+  }
   .project-credit {
     font-style: italic;
     margin: 1rem 0 2rem;
@@ -113,7 +119,7 @@
   }
   .project-back {
     display: inline-block;
-    color: $gray-800;
+    color: var(--text);
     margin-bottom: 2rem;
     padding: .5rem 0;
     font-weight: 600;
@@ -127,7 +133,7 @@
       max-width: 100%;
       color: $white;
       &:focus-visible {
-        outline: 3px solid $gray-900;
+        outline: 3px solid var(--focus);
         outline-offset: 3px;
       }
     }
@@ -156,8 +162,8 @@
     gap: .45rem 1rem;
     padding: 1.5rem 0;
     margin-bottom: 2rem;
-    border-top: 1px solid $gray-300;
-    border-bottom: 1px solid $gray-300;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
     dd { margin: 0; }
   }
   .project-body {
@@ -166,7 +172,7 @@
     p, ol, ul { margin-bottom: 1.5rem; }
     img { max-width: 100%; }
     p a {
-      color: $gray-800;
+      color: var(--text);
       text-decoration: underline;
     }
   }

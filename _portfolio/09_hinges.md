@@ -2,7 +2,7 @@
 title: "The Hinge Villa"
 slug: the-hinge
 year: "2020"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "IMA Studio"
 image: "assets/img/portfolio/hinge/thumbhinge.jpg"
 image_width: 1536

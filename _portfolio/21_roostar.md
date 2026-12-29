@@ -2,8 +2,8 @@
 title: "Roostar Café"
 slug: roostar-cafe
 year: "2023"
-discipline: "Interiors"
-subtitle: "In cooperation with Abad Architects"
+disciplines: [Interiors]
+subtitle: "In cooperation with ABaD Architects"
 image: "assets/img/portfolio/roostar/roostar.jpg"
 image_width: 1280
 image_height: 960

@@ -11,8 +11,8 @@
 # -----------------
 en: &DEFAULT_EN
   header:
-    title: Computational Architecture Designer
-    text: ARASH AHMADIAN
+    title: Architect & Computational Designer
+    text: Arash Ahmadian
     button: View portfolio
     buttonlink: "#portfolio"
 
@@ -88,23 +88,29 @@ en: &DEFAULT_EN
         # you can enforce the alignment
         align: right
       - title: "Securities and Exchange Organization of Iran"
-        year: "2022-2024"
-        desc: "I joined the building engineering team as an architectural consultant in the summer of 2022."
+        year: "2022–present"
+        desc: "I have worked as an architectural consultant with the building engineering team since the summer of 2022."
         image: assets/img/timeline/SEO.png
         alt:
         align: right
       - title: "Architraz + Arxe Coop."
-        year: "2023-present"
-        desc: "I joined the design team as a **Senior Architect** when Architraz and Arxe merged in early 2023. My work there has included architectural projects and competitions at a range of scales."
+        year: "2023–2026"
+        desc: "I joined the team as a **Senior Architect** when Architraz and Arxe merged in early 2023. I worked on architectural projects and competitions at a range of scales until 2026."
         image: assets/img/timeline/architraz.jpg
         alt:
         align: right
       - title: "PhD in Computational Architecture and Technology"
-        year: "2023-present"
-        desc: "**[University of Tehran](https://finearts.ut.ac.ir/en/home)** College of Fine Arts"
+        year: "2023–present"
+        desc: "I’m a PhD candidate at the **[University of Tehran](https://finearts.ut.ac.ir/en/home)**, College of Fine Arts, under the supervision of Professor Mahmoud Golabchi."
         image: assets/img/timeline/ut.png
         alt:
         align: left
+      - title: "ABaD Architects"
+        year: "2026–present"
+        desc: "I joined ABaD Architects in 2026 and continue to work with the studio."
+        image: assets/img/previews/abad.webp
+        alt: ""
+        align: right
     end: "the journey <br> continues..."
 
   about:
@@ -115,13 +121,11 @@ en: &DEFAULT_EN
 
       I’m interested in how a design moves from a digital model to a physical building. My projects include studies of airflow in double-skin façades, molds for casting angled bricks and panels for a backlit steel staircase.
 
-      After completing my master’s in computational architecture design at Pars University, I began doctoral studies in computational architecture and technology at the University of Tehran in 2023.
+      I’m currently a PhD candidate in Computational Architecture and Technology at the University of Tehran. My doctoral supervisor is Professor Mahmoud Golabchi. I began my doctoral studies in 2023 after completing my master’s in computational architecture design at Pars University.
     section: about
 
   clients:
     section: clients
-    max-height: 100px
-    horizontal-scrolling: "" #"yes/no"
     list:
       - title: "FUCMP office"
         url: https://architizer.com/firms/hamed-kamelnia/
@@ -141,14 +145,15 @@ en: &DEFAULT_EN
       - title: "Arxe Coop"
         url: https://www.instagram.com/arxecoop/
         logo: assets/img/clients/arxe.jpg
-      - title: "Abad Architects"
+      - title: "ABaD Architects"
         url: https://www.instagram.com/abadarchitects/
-        logo: assets/img/clients/abad.jpg
+        logo: assets/img/previews/abad.webp
+      - title: "RYRA Studio"
+        url: https://www.instagram.com/ryrastudio/?hl=en
+        logo: assets/img/clients/ryra.jpg
 
   team:
     title: "MENTORS"
-    text: "Here are some of the amazing people, colleagues and mentors who were mentioned above and I have had the pleasure to work with."
-    subtext: "Studios and organizations represented in the portfolio"
     section: team
     people:
       - name: "Prof. Mahmoud Golabchi"

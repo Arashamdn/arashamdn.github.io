@@ -2,7 +2,7 @@
 title: "ISC Corridor"
 slug: isc-corridor
 year: "2018"
-discipline: "Interiors"
+disciplines: [Interiors, Fabrication]
 subtitle: "IMA Studio"
 image: "assets/img/portfolio/iscc/iscc.jpg"
 image_width: 786

@@ -2,7 +2,7 @@
 title: "Origami Villa"
 slug: origami-villa
 year: "2018"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "Studio IMA"
 image: "assets/img/portfolio/roodehen/thumb.jpg"
 image_width: 959

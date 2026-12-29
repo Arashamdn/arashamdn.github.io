@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light;
+  --page: #fff;
+  --section: #f5f6f7;
+  --surface: #fff;
+  --text: #20262a;
+  --muted: #59636b;
+  --line: #cdd3d6;
+  --focus: #805900;
+  --shadow: 0 12px 40px rgba(17, 25, 30, .14);
+  --masthead: 244, 244, 239;
+  --masthead-grid: rgba(15, 34, 39, .05);
+  --masthead-art: invert(1) hue-rotate(180deg);
+  --nav: #f9f9f7;
+}
+
+@mixin dark-palette {
+  color-scheme: dark;
+  --page: #14191d;
+  --section: #0e1215;
+  --surface: #20272c;
+  --text: #f1f3f4;
+  --muted: #b6c1ca;
+  --line: #455159;
+  --focus: #{$primary};
+  --shadow: 0 12px 40px rgba(0, 0, 0, .45);
+  --masthead: 16, 25, 30;
+  --masthead-grid: rgba(255, 255, 255, .034);
+  --masthead-art: none;
+  --nav: #1d2429;
+}
+
+:root[data-theme="dark"] { @include dark-palette; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) { @include dark-palette; }
+}
+
+body {
+  color: var(--text);
+  background-color: var(--page);
+}
+.bg-light { background-color: var(--section) !important; }
+.bg-white { background-color: var(--page) !important; }
+.text-muted { color: var(--muted) !important; }
+.form-control, .form-control:focus {
+  background-color: var(--surface);
+  color: var(--text);
+  border-color: var(--line);
+}
+main a:not([class]) {
+  color: var(--text);
+  text-decoration: underline;
+}
+main :focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}

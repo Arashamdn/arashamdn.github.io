@@ -2,7 +2,7 @@
 title: "Baharan Villa"
 slug: baharan-villa
 year: "2019"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "IMA Studio"
 image: "assets/img/portfolio/baharan/baharthumb.jpg"
 image_width: 1702

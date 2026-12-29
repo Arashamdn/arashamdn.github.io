@@ -2,7 +2,7 @@
 title: "Game of Life"
 slug: game-of-life
 year: "2019"
-discipline: "Research & fabrication"
+disciplines: [Research]
 subtitle: "Computational Architecture Design III coursework"
 image: "assets/img/portfolio/gameoflife/top.jpg"
 image_width: 850

@@ -2,7 +2,7 @@
 title: "MicroHome Competition 2024"
 slug: microhome-2024
 year: "2024"
-discipline: "Architecture"
+disciplines: [Architecture, Research]
 subtitle: "Architraz + Arxe co-op"
 image: "assets/img/portfolio/microhome/thumb.jpg"
 image_width: 1000

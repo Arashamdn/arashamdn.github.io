@@ -2,7 +2,7 @@
 title: "The Walls — Narenjestan Office Building"
 slug: narenjestan
 year: "2020"
-discipline: "Architecture"
+disciplines: [Architecture]
 subtitle: "IMA Studio"
 image: "assets/img/portfolio/narenjestan/thumbnnarenj.jpg"
 image_width: 850

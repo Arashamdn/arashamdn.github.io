@@ -1,49 +1,134 @@
-// Styling for the masthead
+// The right side uses the original portrait-format thesis rendering.
 header.masthead {
-  text-align: center;
-  color: white;
-  background-color: $gray-900;
-  background-image: linear-gradient(rgba($black, .52), rgba($black, .2) 45%, transparent), url("#{$header-image}");
-  background-repeat: no-repeat;
-  background-attachment: scroll;
-  background-position: center center;
-  background-size: cover;
-  .intro-text {
-    padding-top: 150px;
-    padding-bottom: 100px;
+  isolation: isolate;
+  position: relative;
+  color: var(--text);
+  background: rgb(var(--masthead));
+  overflow: hidden;
+
+  .masthead-photo {
+    position: absolute;
+    z-index: -2;
+    inset: 0 0 0 auto;
+    width: max(47%, 550px);
+    background: url("#{$header-image}") 40% 14% / cover no-repeat;
+    mask-image: linear-gradient(to right, transparent, #000 32%);
+  }
+  &::before, &::after {
+    content: "";
+    inset: 0;
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+  }
+  &::before {
+    background:
+      linear-gradient(180deg, rgba(var(--masthead), .94), transparent 25%),
+      linear-gradient(0deg, rgba(var(--masthead), .3), transparent 24%);
+  }
+  &::after {
+    background-image:
+      linear-gradient(90deg, var(--masthead-grid) 1px, transparent 1px),
+      linear-gradient(var(--masthead-grid) 1px, transparent 1px);
+    background-size: 4.5rem 4.5rem;
+    mask-image: linear-gradient(to right, #000, transparent 68%);
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: clamp(690px, 55vw, 920px);
+    padding-block: 9.5rem 3.5rem;
+  }
+  .intro-lead-in {
+    font-size: clamp(.78rem, 1.1vw, 1rem);
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--focus);
+    margin: 0 0 1.2rem;
+    @include heading-font;
+  }
+  .intro-heading {
+    font-size: clamp(4rem, 7.3vw, 7.5rem);
+    line-height: .96;
+    letter-spacing: -.055em;
+    max-width: 6em;
+    margin: 0 0 2.25rem;
+  }
+  .btn {
+    padding: .9rem 1.5rem;
+    i { margin-left: 1.25rem; }
+  }
+  .tower-study {
+    display: block;
+    margin-top: clamp(3rem, 5vw, 5rem);
+    width: min(390px, 40vw);
+    color: var(--text);
+    text-decoration: none;
+    @include heading-font;
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      filter: var(--masthead-art);
+    }
+    > span {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      margin-top: .9rem;
+      padding-top: .85rem;
+      border-top: 1px solid var(--line);
+      font-size: .82rem;
+      font-weight: 700;
+    }
+    .study-subtitle {
+      color: var(--muted);
+      font-weight: 400;
+    }
+    i {
+      margin-left: auto;
+      color: var(--focus);
+      transform: rotate(-45deg);
+    }
+    &:is(:hover, :focus-visible) > span { color: var(--focus); }
+  }
+
+  @media (min-width: 768px) and (max-width: 991px) {
+    .masthead-photo { width: 49%; background-size: auto 109%; }
+    .container { padding-top: 7rem; }
+    .intro-lead-in { letter-spacing: .06em; }
+    .tower-study > span { font-size: .75rem; }
+  }
+  @media (max-width: 767px) {
+    .masthead-photo {
+      width: 100%;
+      height: 75%;
+      background-position: 42% 12%;
+      mask-image: linear-gradient(to bottom, #000 38%, transparent 98%);
+    }
+    &::before {
+      background: linear-gradient(to top, rgb(var(--masthead)) 37%, rgba(var(--masthead), .94) 59%, transparent 77%);
+    }
+    .container {
+      min-height: 0;
+      padding: clamp(17rem, 68vw, 22rem) 1.5rem 2.75rem;
+    }
     .intro-lead-in {
-      font-size: 22px;
-      font-style: italic;
-      line-height: 1.4;
-      margin-bottom: 25px;
-      @include serif-font;
+      margin-bottom: .85rem;
+      font-size: clamp(.625rem, 2.75vw, .82rem);
+      letter-spacing: .07em;
     }
     .intro-heading {
-      font-size: clamp(2rem, 11vw, 50px);
-      font-weight: 700;
-      line-height: 1.15;
-      margin-bottom: 25px;
-      @include heading-font;
+      font-size: clamp(3.125rem, 14.5vw, 5rem);
+      margin-bottom: 1.75rem;
     }
-  }
-}
-@media (min-width: 768px) {
-  header.masthead {
-    .intro-text {
-      padding-top: 300px;
-      padding-bottom: 200px;
-      .intro-lead-in {
-        font-size: 40px;
-        font-style: italic;
-        margin-bottom: 25px;
-        @include serif-font;
-      }
-      .intro-heading {
-        font-size: clamp(3rem, 8vw, 75px);
-        font-weight: 700;
-        margin-bottom: 50px;
-        @include heading-font;
-      }
+    .tower-study {
+      width: min(100%, 360px);
+      margin-top: 2rem;
+      > span { font-size: .74rem; gap: .5rem; }
     }
   }
 }

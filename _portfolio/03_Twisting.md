@@ -2,7 +2,7 @@
 title: "Twisting Tower"
 slug: twisting-tower
 year: "2020"
-discipline: "Research & fabrication"
+disciplines: [Architecture, Research]
 subtitle: "Master's Thesis Project"
 image: "assets/img/portfolio/thesis/thesis thumb.jpg"
 image_width: 850

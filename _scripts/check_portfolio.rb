@@ -10,10 +10,12 @@ abort "Could not read the site's image paths from Git" unless $?.success?
 images = files.force_encoding("UTF-8").split("\0").to_set
 
 home = File.join(site, "index.html")
-slugs = File.read(home, encoding: "UTF-8").scan(%r{href="[^"]*/portfolio/([^/"]+)/"}).flatten
+# A project may also be featured in the masthead. Count only grid cards here.
+cards = File.read(home, encoding: "UTF-8").scan(/<a\b[^>]*class="portfolio-link"[^>]*>/)
+slugs = cards.filter_map { |card| card[%r{href="[^"]*/portfolio/([^/"]+)/"}, 1] }
 pages = Dir.glob(File.join(site, "portfolio", "*", "index.html"))
 generated = pages.map { |path| File.basename(File.dirname(path)) }
-unless slugs.any? && slugs.sort == generated.sort
+unless slugs.any? && slugs.size == cards.size && slugs.sort == generated.sort
   abort "Each portfolio page must have one matching link on the homepage"
 end
 
