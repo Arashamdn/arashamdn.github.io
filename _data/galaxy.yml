@@ -1,0 +1,26 @@
+# The order here sets the route through existing projects. The number
+# selects the cover within that project's gallery, starting at zero.
+# New projects appear first automatically until placed in the sequence.
+twisting-tower: header
+isc-corridor: 0
+the-hinge: 0
+microhome-2024: 1
+hasanseyf-tower: 4
+roostar-cafe: 0
+sarv-office-building: 0
+parametric-brick-wall: 0
+chintz-plaza: 1
+station-number-1: 0
+naami-perfume-shop: 10
+vozara-tower: 0
+novum-bk: 2
+origami-villa: 3
+tajrish-square: 5
+karoon-office-building: 1
+baharan-villa: 0
+game-of-life: 4
+the-steps: 0
+seashell-hotel: 0
+narenjestan: 0
+ferdowsi-university: 5
+golestan-university: 5

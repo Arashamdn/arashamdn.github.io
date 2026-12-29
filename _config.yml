@@ -18,6 +18,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 
 title      : Arash Ahmadian
 email      : arash.amdn@gmail.com
+phone      : "+98 938 536 3163"
 description: Computational Designer & Architect
 author     : Arash
 logo       :     #optional, defaults to site title

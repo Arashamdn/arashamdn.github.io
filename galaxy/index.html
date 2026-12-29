@@ -1,0 +1,47 @@
+---
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Galaxy mode | {{ site.title | escape }}</title>
+  <meta name="theme-color" content="#07090d">
+  <meta name="description" content="Explore {{ site.title | escape }}’s projects, timeline and collaborators in an interactive galaxy.">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  {% assign version = site.time | date: '%s' %}
+  <link rel="stylesheet" href="{{ '/assets/galaxy/galaxy.css' | relative_url }}?v={{ version }}">
+  <script defer src="{{ '/assets/js/galaxy.js' | relative_url }}?v={{ version }}"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M2 12h19M13 4l8 8-8 8"/></symbol>
+    <symbol id="i-visit" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M2 9V2h7m6 0h7v7m0 6v7h-7m-6 0H2v-7"/></symbol>
+  </defs></svg>
+<div id="space" aria-hidden="true"><div class="nebula"></div><canvas id="stars"></canvas></div>
+<main id="world" aria-label="Interactive portfolio">
+ <div id="homeMap" class="atlas"></div>
+ <div id="hub" class="atlas"></div>
+ <div id="journey"></div>
+ <div id="return"></div>
+</main>
+<header id="bar">
+ <div class="location"><a class="identity" href="{{ '/' | relative_url }}" aria-label="Choose portfolio mode" title="Choose mode">{% include monogram.html %}</a><span id="place">Overview</span></div>
+ <div class="tools"><button data-home title="Home" aria-label="Home"><svg viewBox="0 0 24 24" class="icon"><path d="M3 10.1 12 3l9 7.1V21h-6.3v-6.7H9.3V21H3Z"/></svg></button><button data-tool="menu" id="toggle" aria-haspopup="dialog">Menu <svg viewBox="0 0 26 20" class="icon"><path d="M1 6h24M1 14h24"/></svg></button></div>
+</header>
+<div id="guide"><svg viewBox="0 0 20 28"><rect x="2.5" y="1" width="15" height="25" rx="7.5"/><path d="M10 7v5"/></svg><span>Point and scroll to zoom</span></div>
+<dialog id="panel" aria-labelledby="modalName"></dialog>
+<div id="spoken" class="sr" role="status" aria-live="polite"></div>
+<div id="fallback">
+  <h1>{{ site.title | escape }}</h1>
+  <p>Galaxy mode uses JavaScript.</p>
+  <a href="{{ '/simple/' | relative_url }}">Browse in Simple mode <span aria-hidden="true">→</span></a>
+</div>
+{% include galaxy/data.html %}
+</body>
+</html>

@@ -1,0 +1,51 @@
+{% assign text = site.data.sitetext[site.locale] %}
+{% assign cv = site.data.navigation[site.locale].nav | where: 'title', 'CV' | first %}
+{% assign projects = site.portfolio | sort: 'year' | reverse %}
+{% capture data %}
+{
+  "url": {{ '/' | absolute_url | jsonify }},
+  "simple": {{ '/simple/' | relative_url | jsonify }},
+  "legal": {{ '/legal.html' | relative_url | jsonify }},
+  "cv": {{ cv.url | relative_url | jsonify }},
+  "email": {{ site.email | jsonify }},
+  "phone": {{ site.phone | jsonify }},
+  "header": {{ text.header | jsonify }},
+  "services": {{ text.services | jsonify }},
+  "footer": {{ text.footer | jsonify }},
+  "contact": {{ text.contact | jsonify }},
+  "about": { "body": {{ text.about.body | markdownify | jsonify }} },
+  "team": {{ text.team | jsonify }},
+  "clients": {{ text.clients | jsonify }},
+  "assetsRoot": {{ '/' | relative_url | jsonify }},
+  "timeline": { "events": [
+    {% for event in text.timeline.events %}
+    {
+      "title": {{ event.title | jsonify }},
+      "year": {{ event.year | jsonify }},
+      "desc": {{ event.desc | markdownify | jsonify }},
+      "image": {{ event.image | relative_url | jsonify }},
+      "alt": {{ event.alt | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ] },
+  "order": {{ site.data.galaxy | jsonify }},
+  "headerImage": {{ site.data.style.header-image | relative_url | jsonify }},
+  "projects": [
+    {% for project in projects %}
+    {
+      "slug": {{ project.slug | jsonify }},
+      "title": {{ project.title | jsonify }},
+      "year": {{ project.year | jsonify }},
+      "subtitle": {{ project.subtitle | jsonify }},
+      "disciplines": {{ project.disciplines | jsonify }},
+      "details": {{ project.details | jsonify }},
+      "caption": {{ project.caption | jsonify }},
+      "image": {{ project.image | relative_url | jsonify }},
+      "alt": {{ project.alt | jsonify }},
+      "body": {{ project.content | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+{% endcapture %}
+<script type="application/json" id="portfolio-data">{{ data | replace: '<', '\u003c' }}</script>

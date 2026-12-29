@@ -1,0 +1,52 @@
+---
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07090e">
+  <title>{{ site.title | escape }} — {{ site.description | escape }}</title>
+  <meta name="description" content="Explore {{ site.title | escape }}’s architecture, computational design and research in a project grid or an interactive galaxy.">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <meta property="og:image" content="{{ site.data.style.header-image | absolute_url }}">
+  <script>
+    // Bookmarks to sections of the original homepage still open at that section.
+    function followSection() {
+      if (/^#(page-top|services|portfolio|about|timeline|team|clients|contact|footer|project-[\w-]+)$/.test(location.hash)) {
+        location.replace({{ '/simple/' | relative_url | jsonify }} + location.search + location.hash);
+      }
+    }
+    followSection();
+    addEventListener('hashchange', followSection);
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/choose.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script defer src="{{ '/assets/js/choose.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</head>
+<body>
+  <header>
+    {% include monogram.html %}
+    <div>
+      <h1>{{ site.title | escape }}</h1>
+      <p>{{ site.data.sitetext[site.locale].header.title | escape }}</p>
+    </div>
+  </header>
+  <main aria-label="Choose a portfolio mode">
+    <a class="mode simple" href="{{ '/simple/' | relative_url }}">
+      <img class="scene" src="{{ '/assets/img/previews/twisting-tower.webp' | relative_url }}" alt="" fetchpriority="high" width="720" height="720">
+      <div class="label">
+        <h2>Simple mode {% include enter-arrow.html %}</h2>
+        <p>Browse the project grid</p>
+      </div>
+    </a>
+    <a class="mode galaxy" href="{{ '/galaxy/' | relative_url }}">
+      <div class="scene" aria-hidden="true"><canvas id="model"></canvas></div>
+      <div class="label">
+        <h2>Galaxy mode {% include enter-arrow.html %}</h2>
+        <p>Scroll to travel through space</p>
+      </div>
+    </a>
+  </main>
+</body>
+</html>
