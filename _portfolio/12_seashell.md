@@ -10,7 +10,7 @@ image_height: 836
 alt: "Curved exterior of the Seashell Hotel on Kish Island"
 caption:
   subtitle: "A 150-room hotel on Kish Island"
-  thumbnail: "assets/img/previews/seashell-hotel.webp"
+  thumbnail: "assets/img/previews/seashell-hotel-v2.webp"
 details:
   Location: "Kish, Hormozgan, Iran"
   Category: "Hotel Design"

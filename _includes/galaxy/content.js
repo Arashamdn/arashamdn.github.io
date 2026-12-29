@@ -17,7 +17,11 @@ for (const project of SITE.projects) {
   }
   project.body = article.innerHTML;
   const cover = SITE.order[project.slug];
-  project.cover = cover === 'header' ? SITE.headerImage : project.gallery[cover]?.[0] || project.image;
+  if (cover === 'thumbnail') {
+    project.cover = SITE.assetsRoot + project.caption.thumbnail;
+  } else {
+    project.cover = cover === 'header' ? SITE.headerImage : project.gallery[cover]?.[0] || project.image;
+  }
 }
 for (const person of SITE.team.people) person.image = SITE.assetsRoot + person.image;
 for (const firm of SITE.clients.list) firm.logo = SITE.assetsRoot + firm.logo;

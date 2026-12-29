@@ -10,7 +10,7 @@ image_height: 984
 alt: "Variable openings in a wall of angled bricks"
 caption:
   subtitle: "Design and fabrication of an adjustable brick mold"
-  thumbnail: "assets/img/previews/parametric-brick-wall.webp"
+  thumbnail: "assets/img/previews/parametric-brick-wall-v2.webp"
 details:
   Course: "Computational Design II, Master’s Program in Computational Design"
   Category: "Product Design, Parametric Mold Design, Fabrication"

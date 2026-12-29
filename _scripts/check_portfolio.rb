@@ -42,6 +42,7 @@ projects.each do |project|
   abort "Gallery mismatch for #{slug}" unless html.scan('<figure class="project-image">').size == count
   abort "Missing return link for #{slug}" unless html.include?("/simple/#project-#{slug}")
   cover = data.fetch("order").fetch(slug, 0)
+  next if cover == "thumbnail" && !project.dig("caption", "thumbnail").to_s.empty?
   next if cover == "header" || (cover.is_a?(Integer) && cover.between?(0, count - 1))
   abort "Invalid Galaxy cover for #{slug}"
 end

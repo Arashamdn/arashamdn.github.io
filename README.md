@@ -6,7 +6,7 @@ Jekyll builds [arashamdn.github.io](https://arashamdn.github.io/) from this repo
 
 The [landing page](index.html) links to [Simple](simple/index.md) and [Galaxy](galaxy/index.html). Both modes read the same project files and profile data. The original `/portfolio/<slug>/` addresses still work. Old homepage bookmarks such as `/#timeline` open the corresponding Simple section.
 
-Galaxy uses the rendered project figures for its galleries. The order of the slugs in [the Galaxy sequence](_data/galaxy.yml) determines the order within each discipline. A new project appears first automatically. To place it elsewhere, add its slug in the desired position with a gallery image number. Use `0` for the main image, `1` for the first additional image, or `header` for the site header.
+Galaxy uses the rendered project figures for its galleries. The order of the slugs in [the Galaxy sequence](_data/galaxy.yml) determines the order within each discipline. A new project appears first automatically. To place it elsewhere, add its slug in the desired position. Use `thumbnail` to share the Simple grid cover, `0` for the main image, `1` for the first additional image, or `header` for the site header. The gallery keeps its original images regardless of the cover.
 
 The [Galaxy entry script](assets/js/galaxy.js) combines the files in [the Galaxy includes](_includes/galaxy/) when Jekyll builds the site. Its [stylesheet and background images](assets/galaxy/) are separate from the Simple theme.
 

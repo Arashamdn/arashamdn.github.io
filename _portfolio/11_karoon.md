@@ -10,7 +10,7 @@ image_height: 709
 alt: "Curved glass façade above the open parking floors of the Karoon office tower"
 caption:
   subtitle: "A continuous façade for a mixed-use tower"
-  thumbnail: "assets/img/previews/karoon-office-building.webp"
+  thumbnail: "assets/img/previews/karoon-office-building-v2.webp"
 details:
   Location: "Ahvaz, Khuzestan, Iran"
   Client: "Tourism Bank"

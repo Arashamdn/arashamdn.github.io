@@ -10,7 +10,7 @@ image_height: 775
 alt: "Overview of the Golestan University campus master plan"
 caption:
   subtitle: "Campus planning and passive ventilation"
-  thumbnail: "assets/img/previews/golestan-university.webp"
+  thumbnail: "assets/img/previews/golestan-university-v2.webp"
 details:
   Client: "Golestan University"
   Category: "University Master Plan Design"

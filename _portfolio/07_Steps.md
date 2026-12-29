@@ -11,7 +11,7 @@ alt: "Street view of the stepped office building with vertical fins above a tree
 caption:
   title: "The Steps"
   subtitle: "A bank and offices with stepped public terraces"
-  thumbnail: "assets/img/previews/the-steps.webp"
+  thumbnail: "assets/img/previews/the-steps-v2.webp"
 details:
   Client: "Tourism Bank"
   Category: "Architectural Concept Design"

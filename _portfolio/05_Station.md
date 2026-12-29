@@ -10,7 +10,7 @@ image_height: 1181
 alt: "Architectural rendering of the first tram station on the Ferdowsi University campus"
 caption:
   subtitle: "Form finding through airflow analysis"
-  thumbnail: "assets/img/previews/station-number-1.webp"
+  thumbnail: "assets/img/previews/station-number-1-v2.webp"
 details:
   Course: "Final Architectural Design Project, BSc in Architecture"
   Professor: "Dr. Hamed Kamelnia"
