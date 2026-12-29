@@ -71,11 +71,13 @@ function toward (z) {
     if (to >= end + 1) home();
     return
   }
+  if (cruise?.to === to) return;
+  const distance = abs(to - depth);
   cruise = {
     begin: performance.now(),
     from: depth,
     to,
-    ms: clamp(670 + abs(to - depth) * 305, 470, 1580)
+    ms: coarse.matches ? clamp(240 + distance * 100, 240, 460) : clamp(670 + distance * 305, 470, 1580)
   };
   goal = to;
 }
@@ -85,6 +87,7 @@ function enter (key, sub, fromMenu = false) {
   if ((fromMenu && branch !== key) || depth > end + .65) depth = 0;
   if (fromMenu && depth > 1.5) depth = 0;
   choose(key, sub);
+  if (coarse.matches && key === 'projects' && sub) loadArt(journey.firstElementChild, 'high');
   hover(null);
   toward(sub ? 2 : 1);
 }
@@ -122,7 +125,8 @@ function step (t) {
   const old = depth;
   if (cruise) {
     const u = clamp((t - cruise.begin) / cruise.ms);
-    depth = mix(cruise.from, cruise.to, smooth(0, 1, u));
+    const progress = coarse.matches ? u * (2 - u) : smooth(0, 1, u);
+    depth = mix(cruise.from, cruise.to, progress);
     if (u === 1) cruise = null;
   } else if (depth !== goal) {
     const k = 1 - exp(-dt / (drag ? 22 : 47));
@@ -139,15 +143,17 @@ function step (t) {
     needsDraw = false;
     if (depth > .16 && abs(depth - 1) > .25 && picking) hover(null);
   }
-  const anchor = depth <= 1 ? origin(sourceOf(branch)) : decks[branch] ? origin(sourceOf(child)) : [.5, .5];
-  const strength = depth <= 2 ? Math.sin(PI * clamp(depth <= 1 ? depth : depth - 1)) * .83 : 0;
-  const middle = pow(sin(Math.PI * clamp(depth - end)), 2);
-  cameraCenter[0] = mix(.5, anchor[0], strength);
-  cameraCenter[1] = mix(.5, anchor[1], strength);
-  if (!panel.open && (lastSkyZ !== depth || drifting || (!reduce.matches && t - starsLast > 66))) {
+  const twinkle = !coarse.matches && !reduce.matches && t - starsLast > 66;
+  if (!panel.open && (lastSkyZ !== depth || drifting || twinkle)) {
+    const anchor = depth <= 1 ? origin(sourceOf(branch)) : decks[branch] ? origin(sourceOf(child)) : [.5, .5];
+    const strength = depth <= 2 ? Math.sin(PI * clamp(depth <= 1 ? depth : depth - 1)) * .83 : 0;
+    const middle = pow(sin(Math.PI * clamp(depth - end)), 2);
+    cameraCenter[0] = mix(.5, anchor[0], strength);
+    cameraCenter[1] = mix(.5, anchor[1], strength);
     const z = depth + (Math.ceil((end + 1) * .29) / .29 - (end + 1)) * smooth(end, end + 1, depth);
     starfield(z, cameraCenter, t, Math.min(1, abs(depth - old) * 10 + middle));
-    lastSkyZ = depth;
+    // Draw one final frame without streaks before the mobile sky goes idle.
+    lastSkyZ = old !== depth ? -1 : depth;
     starsLast = t;
   }
   requestAnimationFrame(step);
@@ -157,7 +163,7 @@ function resize () {
   resizeSpace();
   needsDraw = true;
   lastSkyZ = -1;
-  $('#guide span').textContent = matchMedia('(pointer:coarse)').matches ? 'Tap a section or swipe to zoom' : 'Point and scroll to zoom';
+  $('#guide span').textContent = coarse.matches ? 'Tap a section or swipe to zoom' : 'Point and scroll to zoom';
   if (panel.open) redrawPanel();
 }
 const pos = e => [e.clientX / W, e.clientY / H];
@@ -177,29 +183,43 @@ function onWheel (e) {
   moveBy(dy * scale, pointer);
 }
 
+function clearDrag () {
+  drag?.button?.classList.remove('pressed');
+  drag = null;
+}
+
 function pointerDown (e) {
-  if (panel.open || e.button !== 0 || e.target.closest('input,textarea,header,a')) return;
+  if (!e.isPrimary || e.button !== 0) return;
+  clearDrag();
+  ignoreClick = false;
+  if (panel.open || e.target.closest('input,textarea,header,a')) return;
+  const touch = e.pointerType === 'touch';
   drag = {
     start: e.clientY,
     last: e.clientY,
     at: pos(e),
     id: e.pointerId,
-    started: false
+    started: false,
+    slop: touch ? 12 : 4,
+    button: touch ? e.target.closest('.star-system') : null
   };
-  ignoreClick = false;
+  drag.button?.classList.add('pressed');
 }
 
 function pointerMove (e) {
   if (panel.open) return;
   pointer = pos(e);
   if (drag && drag.id === e.pointerId) {
-    if (Math.abs(e.clientY - drag.start) > 4) drag.started = true;
+    if (!drag.started && abs(e.clientY - drag.start) > drag.slop) {
+      drag.started = true;
+      drag.button?.classList.remove('pressed');
+    }
     if (drag.started) {
       ignoreClick = true;
       moveBy((drag.last - e.clientY) / clamp(H * .64, 270, 760), drag.at);
       drag.last = e.clientY;
     }
-  } else if (e.pointerType !== 'touch') {
+  } else if (e.pointerType !== 'touch' && !coarse.matches) {
     mx = (pointer[0] - .5) * 2;
     my = (pointer[1] - .5) * 2;
     aimAt(pointer);
@@ -207,21 +227,30 @@ function pointerMove (e) {
 }
 
 function pointerUp (e) {
-  if (drag?.id === e.pointerId) {
-    drag = null;
-    setTimeout(() => {
-      ignoreClick = false
-    }, 35)
+  if (drag?.id !== e.pointerId) return;
+  const { button, started, at, start, slop } = drag;
+  clearDrag();
+  if (!button || started || panel.open || e.type !== 'pointerup') return;
+  // Use the pressed button even if its floating label moved under the finger.
+  ignoreClick = true;
+  if (abs(e.clientX - at[0] * W) <= slop && abs(e.clientY - start) <= slop) {
+    activateButton(button);
   }
 }
 
 function clickAction (e) {
-  if (ignoreClick) {
+  // Swipes and handled taps can still produce a delayed native click.
+  // Keep keyboard and assistive activation (a click count of zero) working.
+  if (ignoreClick && e.detail) {
+    ignoreClick = false;
     e.preventDefault();
     return
   }
   const b = e.target.closest('button');
-  if (!b) return;
+  if (b) activateButton(b);
+}
+
+function activateButton (b) {
   const d = b.dataset;
   if (d.home !== undefined) {
     home();
@@ -316,7 +345,7 @@ function boot () {
   addEventListener('pointerup', pointerUp);
   addEventListener('pointercancel', pointerUp);
   addEventListener('blur', () => {
-    drag = null;
+    clearDrag();
     ignoreClick = false
   });
   document.addEventListener('click', clickAction);

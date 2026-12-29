@@ -21,9 +21,12 @@ const escapeHTML = s => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;
 const icon = (id, cls = '') => '<svg class="icon ' + cls + '" aria-hidden="true"><use href="#i-' + id + '"/></svg>';
 const photo = (path, alt = '') => '<img data-path="' + escapeHTML(path) + '" alt="' + escapeHTML(alt) + '" draggable="false">';
 
-function loadArt (root) {
+function loadArt (root, priority = 'auto') {
   $$('img[data-path]', root).forEach(im => {
-    if (!im.hasAttribute('src')) im.src = im.dataset.path
+    if (im.hasAttribute('src')) return;
+    im.fetchPriority = priority;
+    im.decoding = 'async';
+    im.src = im.dataset.path
   });
 }
 const external = (url, label) => '<a target="_blank" rel="noopener noreferrer" href="' + escapeHTML(url) + '">' + escapeHTML(label) + '</a>';

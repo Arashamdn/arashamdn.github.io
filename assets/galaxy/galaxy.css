@@ -530,27 +530,29 @@ img {
   }
 }
 
-.star-system:is(.aimed, :hover, :focus-visible) .orb {
-  transform: translateY(-18%) scale(1.13);
-  filter: brightness(1.13)
-}
+@media (hover: hover) and (pointer: fine) {
+  .star-system:is(.aimed, :hover, :focus-visible) .orb {
+    transform: translateY(-18%) scale(1.13);
+    filter: brightness(1.13)
+  }
 
-.star-system:is(.aimed, :hover, :focus-visible) .caption {
-  color: var(--tone)
-}
+  .star-system:is(.aimed, :hover, :focus-visible) .caption {
+    color: var(--tone)
+  }
 
-.star-system:is(.aimed, :hover, :focus-visible) .orb:before {
-  opacity: .24
-}
+  .star-system:is(.aimed, :hover, :focus-visible) .orb:before {
+    opacity: .24
+  }
 
-.star-system:is(.aimed, :hover, :focus-visible) .cloud {
-  transform: translate(-50%, -50%) scale(1.085);
-  opacity: 1
-}
+  .star-system:is(.aimed, :hover, :focus-visible) .cloud {
+    transform: translate(-50%, -50%) scale(1.085);
+    opacity: 1
+  }
 
-.star-system:is(.aimed, :hover, :focus-visible) .moon {
-  filter: saturate(.87) blur(.17px);
-  opacity: calc(var(--a) + .16)
+  .star-system:is(.aimed, :hover, :focus-visible) .moon {
+    filter: saturate(.87) blur(.17px);
+    opacity: calc(var(--a) + .16)
+  }
 }
 
 .projects .star-system,
@@ -1676,6 +1678,47 @@ dialog[open] {
 
   #guide {
     bottom: 3.4vh
+  }
+}
+
+@media (pointer: coarse) {
+  /* Keep the tap target still and cover the label throughout its float. */
+  .star-system {
+    min-width: min(120px, 38vw);
+    height: calc(var(--size)*1.58 + 28px);
+    border-radius: 12px
+  }
+
+  .core h1,
+  .core h2 {
+    text-shadow: none
+  }
+
+  .caption {
+    text-shadow: 0 1px 2px #010203
+  }
+
+  .star-system.pressed .caption {
+    transition: none;
+    color: var(--accent)
+  }
+
+  .star-system.pressed .orb:before {
+    transition: none;
+    opacity: .44
+  }
+
+  /* Float each cluster as a unit instead of compositing every satellite. */
+  .moon {
+    animation: none;
+    transform: translate(-50%, -50%);
+    box-shadow: none;
+    filter: none
+  }
+
+  .star-system .model,
+  .work .figure img {
+    filter: none
   }
 }
 

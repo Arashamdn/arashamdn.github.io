@@ -6,7 +6,8 @@ const sky = $('#stars'),
 const stars = Array.from({
   length: 2750
 }, (_, i) => [rand() * 2.9 - 1.45, rand() * 2.9 - 1.45, rand(), .22 + pow(rand(), 4) * 1.3, rand(), rand()]);
-const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)'),
+  coarse = matchMedia('(pointer: coarse)');
 let W = 0,
   H = 0,
   dpr = 1,
@@ -20,7 +21,7 @@ function resizeSpace () {
   W = innerWidth;
   H = innerHeight;
   mobile = W / H < .92;
-  dpr = Math.min(devicePixelRatio, 1.8);
+  dpr = Math.min(devicePixelRatio, coarse.matches ? 1.25 : 1.8);
   sky.width = Math.round(W * dpr);
   sky.height = Math.round(H * dpr);
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -32,7 +33,7 @@ function starfield (z, focus, time, warp = 0) {
     cy = focus[1] * H;
   const offsetX = px * 13,
     offsetY = py * 10;
-  const drift = reduce.matches ? 0 : time * .00024;
+  const drift = reduce.matches || coarse.matches ? 0 : time * .00024;
   ctx.clearRect(0, 0, W, H);
   const spread = z * .29;
   // Fixed angular coordinates and perspective division bring individual stars past the viewer.
@@ -68,7 +69,9 @@ function starfield (z, focus, time, warp = 0) {
     }
   }
   ctx.globalAlpha = 1;
-  fog.style.transform = 'translate3d(' + ((.5 - focus[0]) * 4 + px * .6) + '%, ' + ((.5 - focus[1]) * 4 + py * .6) + '%,0) scale(' + (1 + .037 * sin(spread * TAU)) + ')';
+  if (!coarse.matches) {
+    fog.style.transform = 'translate3d(' + ((.5 - focus[0]) * 4 + px * .6) + '%, ' + ((.5 - focus[1]) * 4 + py * .6) + '%,0) scale(' + (1 + .037 * sin(spread * TAU)) + ')';
+  }
 }
 
 function cluster (key, files, angle) {
@@ -89,7 +92,8 @@ function cluster (key, files, angle) {
     const html = key === 'contact' ? glyph(file.slice(1)) : '<span class="satellite" style="background-position:' + i * 100 / 13 + '% ' + row * 100 / 9 + '%"></span>';
     pictures.push('<span class="moon" style="--s:' + size + ';--a:' + (.23 + random() * .28) + ';left:' + (50 + x * 51) + '%;top:' + (50 + y * 49) + '%;--lag:-' + (random() * 17) + 's">' + html + '</span>');
   }
-  for (let i = 0; i < 148; i++) {
+  const specks = coarse.matches ? 54 : 148;
+  for (let i = 0; i < specks; i++) {
     let x = (random() - .5) * 95,
       y = (random() - .5) * 80;
     y *= Math.max(.15, 1 - x * x / 2400);

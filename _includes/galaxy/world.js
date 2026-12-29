@@ -205,9 +205,9 @@ function layer (el, x, y, scale, opacity) {
 function map (el, dist, departure, arrival, interactive) {
   const out = dist >= 0,
     t = clamp(abs(dist));
-  visible(el, t < .998 && el.childElementCount > 0);
+  visible(el, t < (out ? .91 : .86) && el.childElementCount > 0);
   if (el.hidden) return;
-  el.inert = !interactive;
+  el.toggleAttribute('inert', !interactive);
   const anchorPos = out ? departure : arrival;
   const gain = out ? 1 / (1 - .827 * t) : 1 / (1 + 4.45 * pow(t, 1.46));
   const movement = out ? smooth(0, 1, t) * gain : 1 - gain;
@@ -295,21 +295,23 @@ function drawWorld (z) {
   const centered = Math.max(fieldAt, z);
   const nodes = journey.children;
   const inFocus = z >= fieldAt - .42 && z < end - .48;
+  // Limit simultaneous full-resolution covers and blurred layers on phones.
+  const horizon = coarse.matches ? 3 : 4.6;
   for (let i = 0; i < nodes.length; i++) {
     const el = nodes[i],
       d = i + fieldAt - centered;
-    const appears = d > -.833 && d < 4.6 && show > .008;
+    const appears = d > -.833 && d < horizon && show > .008;
+    if (!appears && el.hidden) continue;
     visible(el, appears);
     if (!appears) {
-      el.inert = true;
       el.classList.remove('foreground');
       continue
     }
     const active = i === near && inFocus;
-    el.inert = !inFocus || (d < -.5 || d > 2.5);
+    el.toggleAttribute('inert', !inFocus || d < -.5 || d > 2.5);
     el.classList.toggle('foreground', active);
     if (el.dataset.loaded !== 'yes') {
-      loadArt(el);
+      loadArt(el, coarse.matches && d > .5 ? 'low' : 'auto');
       el.dataset.loaded = 'yes'
     }
     const {
@@ -317,16 +319,16 @@ function drawWorld (z) {
       y,
       magnification: s
     } = projectPath(i, d, branch === 'contact' ? 'letter' : 'entry');
-    const fade = (1 - smooth(.15, mobile || branch === 'contact' ? .59 : .77, -d)) * clamp(1 - .17 * Math.max(0, d) - .15 * smooth(0, .92, d)) * (1 - smooth(3.55, 4.6, d));
-    const b = Math.max(0, d - .34);
+    const fade = (1 - smooth(.15, mobile || branch === 'contact' ? .59 : .77, -d)) * clamp(1 - .17 * Math.max(0, d) - .15 * smooth(0, .92, d)) * (1 - smooth(horizon - 1, horizon, d));
+    const blur = Math.max(0, d - .34) * (coarse.matches ? 2.5 : 5.25);
     el.style.opacity = fade;
     el.style.transform = 'translate3d(' + ((x - .5) * W + px * 5 * s) + 'px,' + ((y - .5) * H + py * 4 * s) + 'px,0) scale(' + s + ')';
-    el.style.filter = b > 0 ? 'blur(' + Math.min(18, b * 5.25) + 'px)' : 'none';
+    el.style.filter = blur > 0 ? 'blur(' + Math.min(18, blur) + 'px)' : 'none';
     el.style.zIndex = String(100 - i);
     const more = $('.details', el);
     if (more) {
       more.style.opacity = 1 - smooth(.26, .73, abs(d));
-      more.inert = !active
+      more.toggleAttribute('inert', !active)
     }
     const fig = $('.figure', el);
     if (fig) {
@@ -335,7 +337,7 @@ function drawWorld (z) {
   }
   const q = end - z;
   visible(exitMap, q < 3.1 && show > .15);
-  exitMap.inert = !portalReady || exit > .53;
+  exitMap.toggleAttribute('inert', !portalReady || exit > .53);
   if (!exitMap.hidden) {
     const {
       x,
