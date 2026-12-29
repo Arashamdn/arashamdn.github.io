@@ -2,7 +2,8 @@
 header.masthead {
   text-align: center;
   color: white;
-  background-image: url("#{$header-image}");
+  background-color: $gray-900;
+  background-image: linear-gradient(rgba($black, .52), rgba($black, .2) 45%, transparent), url("#{$header-image}");
   background-repeat: no-repeat;
   background-attachment: scroll;
   background-position: center center;
@@ -13,14 +14,14 @@ header.masthead {
     .intro-lead-in {
       font-size: 22px;
       font-style: italic;
-      line-height: 15px;
+      line-height: 1.4;
       margin-bottom: 25px;
       @include serif-font;
     }
     .intro-heading {
-      font-size: 50px;
+      font-size: clamp(2rem, 11vw, 50px);
       font-weight: 700;
-      line-height: 35px;
+      line-height: 1.15;
       margin-bottom: 25px;
       @include heading-font;
     }
@@ -34,14 +35,12 @@ header.masthead {
       .intro-lead-in {
         font-size: 40px;
         font-style: italic;
-        line-height: 40px;
         margin-bottom: 25px;
         @include serif-font;
       }
       .intro-heading {
-        font-size: 75px;
+        font-size: clamp(3rem, 8vw, 75px);
         font-weight: 700;
-        line-height: 75px;
         margin-bottom: 50px;
         @include heading-font;
       }

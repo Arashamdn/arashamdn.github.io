@@ -13,45 +13,44 @@ en: &DEFAULT_EN
   header:
     title: Computational Architecture Designer
     text: ARASH AHMADIAN
-    button: + More
-    buttonlink: "#services"
+    button: View portfolio
+    buttonlink: "#portfolio"
 
   services:
     title: "Experience"
-    text: "12 years of experience in the field of architecture"
+    text: "Professional practice since 2013"
     section: services
     list:
       - title: "Architecture"
-        desc: "I am an Architectural designer with 10 years of work experience in various prominent architecture studios in Iran."
+        desc: "My work with architectural studios in Iran ranges from interior renovations to office towers and university masterplans."
         icon: fas fa-compass-drafting #find more at https://fontawesome.com/icons
       - title: "Computational Design"
-        desc: "I have delved deeply into various aspects of computational design and its application in architecture and product design, using a parametric approach to problem-solving."
+        desc: "I use parametric models to study daylight, views and airflow, and to develop components for fabrication."
         icon: fas fa-laptop
 #      - title: "[Markdown](https://en.wikipedia.org/wiki/Markdown)"
       - title: "Teaching"
-        desc: "Since the early days of my studies, I have been teaching software and have also worked as a teacher's assistant for numerous university courses over the years."
+        desc: "I have taught design software and worked as a teaching assistant on university courses since my student days."
         icon: fas fa-chalkboard-user
 
   portfolio:
     title: "Portfolio"
-    text: "Educational and Work projects"
+    text: "Professional and academic projects"
     section: portfolio
-    closebutton: "Close Project"
 
   timeline:
     title: "Timeline"
-    text: "Education  -  Work"
+    text: "Education and work"
     section: timeline
     # left is the default
     #start_align: "left"
     events:
-      - title: "HighSchool - Mathematics and Physics Discipline"
+      - title: "High school, mathematics and physics"
         year: "2008-2011"
-        desc: "[National Organization for Development of Exceptional Talents](https://en.wikipedia.org/wiki/Sampad) - **Hasheminejad Highschool** <br>Mashhad"
+        desc: "[National Organization for Development of Exceptional Talents](https://en.wikipedia.org/wiki/Sampad) – **Hasheminejad High School** <br>Mashhad"
         image: assets/img/timeline/nodet.png
         alt: nodet logo
         align: left
-      - title: "B.Sc of Architectural Engineering"
+      - title: "BSc in Architectural Engineering"
         year: "2011-2016"
         desc: "**Ferdowsi University** of Mashhad"
         image: assets/img/timeline/faru.jpg
@@ -59,7 +58,7 @@ en: &DEFAULT_EN
         align: left
       - title: "Ferdowsi University Campus Masterplan Office"
         year: "2013-2015"
-        desc: "Started my first job as a junior architect after finishing my fifth semester as a b.sc student"
+        desc: "I started my first job as a junior architect after the fifth semester of my bachelor’s degree."
         image: assets/img/timeline/fucmpoffice.jpg
         align: right
         alt: FUCMP office
@@ -90,17 +89,17 @@ en: &DEFAULT_EN
         align: right
       - title: "Securities and Exchange Organization of Iran"
         year: "2022-2024"
-        desc: "I started working as the Architectural Consultant to the SEO in the summer of 2022. I contribute my architectural point of view to the great team of building engineers."
+        desc: "I joined the building engineering team as an architectural consultant in the summer of 2022."
         image: assets/img/timeline/SEO.png
         alt:
         align: right
       - title: "Architraz + Arxe Coop."
         year: "2023-present"
-        desc: "The Architraz and Arxe group is an architecture and urbanism research and design studio that started it's work shortly after the merge of the two architectural brands in early 2023. I joined the design team from the very beginning as a **Senior Architect** working on many interesting architectural projects and competitions of various scales."
+        desc: "I joined the design team as a **Senior Architect** when Architraz and Arxe merged in early 2023. My work there has included architectural projects and competitions at a range of scales."
         image: assets/img/timeline/architraz.jpg
         alt:
         align: right
-      - title: "Ph.D of Computational Architecture and Technology"
+      - title: "PhD in Computational Architecture and Technology"
         year: "2023-present"
         desc: "**[University of Tehran](https://finearts.ut.ac.ir/en/home)** College of Fine Arts"
         image: assets/img/timeline/ut.png
@@ -111,7 +110,12 @@ en: &DEFAULT_EN
   about:
     title: "About Me"
     text: ""
-    body: "With a decade of professional experience under my belt, I have honed my skills as an architect while concurrently completing my bachelor's and master's degrees. Now, I am eagerly seeking opportunities to further expand my knowledge and expertise by pursuing a PhD program abroad. <br> In addition to my academic pursuits, I have also established myself as a successful freelance architect and computational designer. My portfolio showcases a broad spectrum of building designs, ranging from large-scale university masterplans and high-rise office buildings to cozy residential apartments, urban design, and charming villas. My diverse range of experiences has enabled me to approach each new project with a unique perspective, resulting in dynamic and innovative designs that are both functional and aesthetically pleasing. <br> My passion for sustainable and green architecture, as well as my expertise in computational design and fabrication, has been the focus of my educational interests and research. I am committed to utilizing cutting-edge technology and methods to create structures that are not only visually striking but also environmentally conscious and energy-efficient. As an aspiring PhD student, I am excited to continue exploring the intersection of sustainability, technology, and architecture, and to develop new ways to integrate these fields in my future work."
+    body: |
+      I’m an architect and computational designer. I began working on the Ferdowsi University campus masterplan while studying architecture in Mashhad. Since then, my work has ranged from the layout of a small perfume shop to the façades of high-rise office buildings.
+
+      I’m interested in how a design moves from a digital model to a physical building. My projects include studies of airflow in double-skin façades, molds for casting angled bricks and panels for a backlit steel staircase.
+
+      After completing my master’s in computational architecture design at Pars University, I began doctoral studies in computational architecture and technology at the University of Tehran in 2023.
     section: about
 
   clients:
@@ -129,7 +133,7 @@ en: &DEFAULT_EN
         url: http://studioima.co/
         logo: assets/img/clients/ima.jpg
       - title: "UARC Architecture Studio"
-        url: https://uarc.org.ir/.
+        url: https://uarc.org.ir/
         logo: assets/img/clients/uarc.jpg
       - title: "Architraz"
         url: http://www.architraz.com/
@@ -144,7 +148,7 @@ en: &DEFAULT_EN
   team:
     title: "MENTORS"
     text: "Here are some of the amazing people, colleagues and mentors who were mentioned above and I have had the pleasure to work with."
-    subtext: below are links to the websites of the company's mentioned in the portfolio section.
+    subtext: "Studios and organizations represented in the portfolio"
     section: team
     people:
       - name: "Prof. Mahmoud Golabchi"
@@ -225,31 +229,29 @@ en: &DEFAULT_EN
 
   contact:
     title: "Contact Me"
-    text: "Email or Message"
+    text: "Write a draft here, then review and send it in your email app."
     section: contact
-    name: "Name*"
-    name-validation: "Please enter your name."
-    email: "Email*"
-    email-validation: "Please enter your email address."
-    phone: "Phone Number"
-    phone-validation: "Please enter your phone number."
-    message: "Message*"
-    message-validation: "Please enter a message."
-    subject: "Contact Form Submission"
-    submit: "Send Message"
+    subject: "Subject"
+    message: "Message"
+    submit: "Open email app"
 
   footer:
     legal: "Privacy Policy"
     social:
       - url: https://twitter.com/Arexvs
+        label: "Twitter"
         icon: "fab fa-twitter"
       - url: https://www.facebook.com/Awrash93
+        label: "Facebook"
         icon: "fab fa-facebook-f"
       - url: https://www.linkedin.com/in/arash-a-sh
+        label: "LinkedIn"
         icon: "fab fa-linkedin-in"
       - url: https://github.com/Arashamdn
+        label: "GitHub"
         icon: "fab fa-github"
       - url: https://instagram.com/awrash.a
+        label: "Instagram"
         icon: "fab fa-instagram"
 en-US:
   <<: *DEFAULT_EN
@@ -383,19 +385,12 @@ es: &DEFAULT_ES
             icon: fab fa-linkedin-in
 
   contact:
-    title: "Contáctenos"
-    text: "Lorem ipsum or call 123456789"
+    title: "Contacto"
+    text: "Escribe un borrador aquí y envíalo desde tu aplicación de correo."
     section: contacto
-    name: "Nombre*"
-    name-validation: "Por favor ingrese su nombre."
-    email: "Correo Electrónico*"
-    email-validation: "Por favor ingrese su correo electrónico."
-    phone: "Número Telefónico*"
-    phone-validation: "Por favor ingrese su número telefónico."
-    message: "Mensaje*"
-    message-validation: "Por favor escriba un mensaje."
-    subject: "Envío del formulario de contacto"
-    submit: "Enviar Mensaje"
+    subject: "Asunto"
+    message: "Mensaje"
+    submit: "Abrir aplicación de correo"
 
   footer:
     legal: "Política de Privacidad"
@@ -539,18 +534,11 @@ de: &DEFAULT_DE
 
   contact:
     title: "Kontakt"
-    text: "Kontaktieren Sie uns."
+    text: "Schreiben Sie hier einen Entwurf. Prüfen und senden Sie ihn dann in Ihrem E-Mail-Programm."
     section: Kontakt
-    name: "Name*"
-    name-validation: "Geben Sie einen Namen ein."
-    email: "E-Mail*"
-    email-validation: "Geben Sie Ihre E-Mail-Addresse ein."
-    phone: "Telefonnummer*"
-    phone-validation: "Geben Sie Ihre Telefonnummer ein."
-    message: "Nachricht*"
-    message-validation: "Schreiben Sie etwas..."
-    subject: "Kontakt-Formular Bestätigung"
-    submit: "Nachricht absenden"
+    subject: "Betreff"
+    message: "Nachricht"
+    submit: "E-Mail-Programm öffnen"
 
   footer:
     legal: "Datenschutzerklärung"

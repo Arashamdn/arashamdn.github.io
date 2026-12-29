@@ -1,30 +1,27 @@
 ---
-title: Roostar Café
-subtitle: In cooperation with Abad Architects
-image: assets/img/portfolio/roostar/roostar thumb.jpg
-alt: Roostar Cafe
-
+title: "Roostar Café"
+slug: roostar-cafe
+year: "2023"
+discipline: "Interiors"
+subtitle: "In cooperation with Abad Architects"
+image: "assets/img/portfolio/roostar/roostar.jpg"
+image_width: 1280
+image_height: 960
+alt: "Central steel counter flanked by curved wooden seating at Roostar Café"
 caption:
-  title: Roostar Café
-  subtitle: Interior Design
-  thumbnail: assets/img/portfolio/roostar/roostar thumb.jpg
+  subtitle: "A brunch counter and curved seating in wood and steel"
+  thumbnail: "assets/img/previews/roostar-cafe.webp"
+details:
+  Client: "Roostar Café"
+  Category: "Interior Design, Built"
+  Program: "Café"
+  Location: "Tehran, Iran"
 ---
-{:.list-inline}
 
-- **Date:** 2023
-- **Client:** Roostar Café
-- **Category:** Interior Design, Built
-- **Program:** Café
-- **Location:** Tehran, Iran
+The brunch station extends Roostar Café’s main lounge into the concourse of Sana Center Mall in Tehran. A central counter separates two rows of tables, with curved wooden benches wrapping around the outer edges.
 
-The Roostar Cafe Brunch Station located in the Sana Center Mall in Tehran is a unique interior design project that is an extension to the pre-existing main lounge of the Roostar Cafe.
+{% include project-image.html src="assets/img/portfolio/roostar/GA.png" alt="Floor plan of the central preparation counter, equipment and seating on both sides" width=2392 height=1425 %}
 
-<img src="assets/img/portfolio/roostar/roostar.jpg" alt="exterior">
+We carried the curves of the counter through to the custom seating and overhead lighting. The bends made fabrication more demanding. Along the back wall, folded steel sheets reflect the light and the warm tones of the wood across the seating area.
 
-The interior needed to be flash and welcoming while being cozy and comfortable. We used wood and steel to give the space an elegant look. With bent steel sheets that covered the back wall, we achieved a mystical glow that encompasses the whole sitting area.
-
-<img src="assets/img/portfolio/roostar/GA.png" alt="GA">
-
-With custom-made furniture, of the same materials we brought harmony to the designed space. The curved design of the seats and counter might have made the fabrication process trickier, but it served the purpose of making the space more welcoming and cozy.
-
-<img src="assets/img/portfolio/roostar/roostar thumb.jpg" alt="exterior">
+{% include project-image.html src="assets/img/portfolio/Roostar/roostar thumb.jpg" alt="Roostar Café seen from the mall concourse, with diners around the mirrored counter" width=860 height=860 %}

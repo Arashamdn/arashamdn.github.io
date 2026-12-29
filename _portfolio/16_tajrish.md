@@ -1,41 +1,42 @@
 ---
-caption: #what displays in the portfolio grid:
-  title: Tajrish Square Reimagined
-  subtitle: Urban Design
-  thumbnail: assets/img/portfolio/tajrish/thumbtaj.jpg
-  
-#what displays when the item is clicked:
-title: Tajrish Square Reimagined
-subtitle: IMA Studio & Kaveh Mehrabani
-image: assets/img/portfolio/tajrish/thumbtaj.jpg
-alt: image alt text
-
+title: "Tajrish Square Reimagined"
+slug: tajrish-square
+year: "2019"
+discipline: "Urban design"
+subtitle: "IMA Studio & Kaveh Mehrabani"
+image: "assets/img/portfolio/tajrish/thumbtaj.jpg"
+image_width: 1134
+image_height: 1134
+alt: "Proposed public plaza at the Tajrish bus terminal"
+caption:
+  subtitle: "A public square above a bus terminal"
+  thumbnail: "assets/img/previews/tajrish-square.webp"
+details:
+  Client: "Tehran Municipality"
+  Category: "Urban Design Proposal"
+  Location: "Tehran, Iran"
 ---
-
-{:.list-inline} 
-- **Date:** 2019
-- **Client:** Tehran Municipality
-- **Category:** Urban Design Proposal
-- **Location:** Tehran, Iran
-
-
 
 A proposed urban architecture intervention for Tehran’s dynamic TAJRISH bus terminal and bazaar area. By placing a slab over the existing bus terminal to the West of Tajrish Bazaar, level with Tajrish Roundabout and taking advantage of a 4.5 level difference,
 
-1- The terminal becomes roofed, protected, and visually separated from the immediate environment. 
+1- The terminal becomes roofed, protected, and visually separated from the immediate environment.
 
-2- A square/plaza is formed level with the existing roundabout. 
+2- A square/plaza is formed level with the existing roundabout.
 
-3- local pedestrian, in particular, and also vehicular circulation is reorganized. 
+3- local pedestrian, in particular, and also vehicular circulation is reorganized.
 
 4- Treating the expansive slab as a newly invented site, small/medium sized structures can be carefully tucked in on the edges, thus augmenting the project’s budgetary feasibility.
 
-<img src="assets/img/portfolio/tajrish/plan.jpg" alt="tajrish plan">
-<img src="assets/img/portfolio/tajrish/sec1.jpg" alt="tajrish section">
-<img src="assets/img/portfolio/tajrish/sec2.jpg" alt="tajrish section">
-<img src="assets/img/portfolio/tajrish/collage1.jpg" alt="tajrish collage">
-<img src="assets/img/portfolio/tajrish/collage2.jpg" alt="tajrish collage">
+{% include project-image.html src="assets/img/portfolio/tajrish/plan.jpg" alt="tajrish plan" width=781 height=1499 %}
 
-Here's a snippet of the Architecture and Building Magazine where the project has been fitured.
+{% include project-image.html src="assets/img/portfolio/tajrish/sec1.jpg" alt="tajrish section" width=2048 height=431 %}
 
-<img src="assets/img/portfolio/tajrish/mag.jpg" alt="architecture and building magazine snippet">
+{% include project-image.html src="assets/img/portfolio/tajrish/sec2.jpg" preview="assets/img/previews/tajrish-square-03.webp" alt="tajrish section" width=3983 height=1457 %}
+
+{% include project-image.html src="assets/img/portfolio/tajrish/collage1.jpg" alt="tajrish collage" width=1996 height=1501 %}
+
+{% include project-image.html src="assets/img/portfolio/tajrish/collage2.jpg" alt="tajrish collage" width=2048 height=1152 %}
+
+The project appeared in *Architecture and Building* magazine.
+
+{% include project-image.html src="assets/img/portfolio/tajrish/mag.jpg" alt="architecture and building magazine snippet" width=1819 height=2552 %}

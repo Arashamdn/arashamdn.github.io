@@ -13,11 +13,11 @@
 
 theme: jekyll-agency
 
-url    : "" # the base hostname & protocol for your site, e.g. http://example.com
+url    : "https://arashamdn.github.io"
 baseurl: "" # the subpath of your site, e.g. /blog
 
 title      : Arash Ahmadian
-email      : arash.amdn@gmail.com #this is also the email contact forms will go to
+email      : arash.amdn@gmail.com
 description: Computational Designer & Architect
 author     : Arash
 logo       :     #optional, defaults to site title
@@ -31,9 +31,18 @@ analytics:
 
 collections:
   portfolio:
+    output: true
+    permalink: /portfolio/:slug/
+
+defaults:
+  - scope:
+      path: ""
+      type: portfolio
+    values:
+      layout: project
 
 markdown: kramdown
-
-# Uncomment following line to use Formspree form ID based URL instead of email based URL
-# Details: https://help.formspree.io/hc/en-us/articles/360017735154-How-to-prevent-spam
-# formspree_form_path: "f/a_form_id"
+exclude:
+  - _portfolio/img.png
+  - README.md
+  - jekyll-agency.gemspec

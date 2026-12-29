@@ -1,22 +1,22 @@
 ---
-title: HasanSeyf Tower
-subtitle: Studio Arxe
-image: assets\img\portfolio\hasanseyf\hs thumb.jpg
-alt: hasanseyf south
-
+title: "HasanSeyf Tower"
+slug: hasanseyf-tower
+year: "2023"
+discipline: "Architecture"
+subtitle: "Studio Arxe"
+image: "assets/img/portfolio/hasanseyf/hs thumb.jpg"
+image_width: 1134
+image_height: 1134
+alt: "South view of HasanSeyf Tower"
 caption:
-  title: HasanSeyf Tower
-  subtitle: Form generation based on view optimization 
-  thumbnail: assets\img\portfolio\hasanseyf\hs thumb.jpg
+  subtitle: "Optimizing views and shading in a high-rise office tower"
+  thumbnail: "assets/img/previews/hasanseyf-tower.webp"
+details:
+  Client: "Tourism Bank"
+  Category: "Architecture Competition, Concept Design, Office Building"
+  Program: "Highrise Office Building"
+  Location: "Tehran, Iran"
 ---
-
-{:.list-inline}
-
-- **Date:** 2023
-- **Client:** Tourism Bank
-- **Category:** Architecture Competition, Concept Design, Office Building
-- **Program:** Highrise Office Building
-- **Location:** Tehran, Iran
 
 In recent decades, the "Shahrak-e-Gharb (West Town)" of Tehran has experienced extensive development, establishing itself as one of the significant commercial and administrative centers in Tehran and the broader region. The area has gained prominence due to its spatial qualities, the historical background of upper-class residential floors, along with its avoidance of the city center's congestion and convenient access to roadways and public transportation. This has led to a continuous growth trend in commercial and administrative activities in the region.
 
@@ -28,19 +28,19 @@ The dual nature of the urban fabric of the "Shahrak-e-Gharb (West Town)" and the
 
 The project site is precisely situated on the edge of this boundary. Therefore, the land settlement of the project from the Farahzadi axis, which is the most important thoroughfare connected to San'at Square and is considered as the gateway to the West Town, on one side, and its placement on the edge of Hasan Seif Street, which is a secondary axis penetrating the residential fabric, leads to the formation of a high-rise building mass with a dual nature. This mass corresponds to a fine-grained context to the north but has an urban-scale impact on the region's skyline. In this regard, the building structure can manifest a dual and hybrid nature relative to these two urban zones.
 
-<img src="assets\img\portfolio\hasanseyf\view diag.jpg" alt="hs view Diag">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/view diag.jpg" preview="assets/img/previews/hasanseyf-tower-01.webp" alt="View analysis for HasanSeyf Tower" width=3508 height=1006 %}
 
 The site's location relative to Farahzadi Boulevard and its access from the southern intersection in the southeast corner of the site turn it into a key point in the design. This allows the project to benefit from the advantage of direct connectivity to Farahzadi Boulevard. Therefore, a central axis is established from the northeast to the southwest within the site's diameter. This axis can create an attractive link between Hassan Seif Boulevard and the Farahzadi axis, enhancing the site's accessibility and connectivity capabilities.
 
 The structure of the network and access in West Town is formed by two geometric systems: organic (in the main arteries) and orthogonal (in the residential fabric). As a result, many buildings constructed on large land plots along the edges of arterial roads have taken curved and arciform shapes due to the curvilinear lines. The magnetic fields created by the radiating force of these curves in the skyline, alongside other benefits of employing this geometry such as enhancing visual diversity and perspectives, make the strategic placement of the main mass within the volumetric coil of the curve a thoughtful and effective choice for the project.
 
-<img src="assets\img\portfolio\hasanseyf\shadow diag.jpg" alt="hs shadow light Diag">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/shadow diag.jpg" preview="assets/img/previews/hasanseyf-tower-02.webp" alt="Shadow study for HasanSeyf Tower" width=3508 height=492 %}
 
 Computational tools and algorithmic design enable the analysis of two key elements: shading on the residential fabric and the creation of the highest-quality views. This allows for the optimal depiction of the volumetric mass in the urban landscape. The resulting mass forms a void in the southern part of the site, connecting the eastern and western edges with a gentle curvature.
 
 In the pursuit of achieving the best placement for the form on the site, an initial analysis is conducted on the surrounding views and perspectives. Considering the views from each point on the site at various elevations outward, scoring points are assigned. In the next stage, based on the permissible occupation level, the points that have garnered the highest scores are selected to shape the final form.
 
-<img src="assets\img\portfolio\hasanseyf\design process.jpg" alt="hs design process">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/design process.jpg" alt="HasanSeyf Tower design process" width=1181 height=1350 %}
 
 In the last step, the curves obtained from connecting the desired points at different elevations are linked, forming an optimized shape in terms of outward views and perspectives. This form is then refined with architectural considerations and considered as the foundational architectural form.
 
@@ -52,19 +52,16 @@ The final volume aims to pull the contrasting faces of the project, which is the
 
 On the other side, this volume, facing the residential fabric, becomes more granular and cellular, revealing another facet of itself. Finally, the interior space of the mass is created by introducing soft and arched cuts on the walls of the floors, blending the internal and overall nature of the mass into a harmonious unity.
 
-<img src="assets\img\portfolio\hasanseyf\hs ext south.png" alt="hs ext south">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs ext south.png" preview="assets/img/previews/hasanseyf-tower-04.webp" alt="HasanSeyf Tower from the south" width=1175 height=850 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs birdeye west.png" alt="hs birdeye west">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs birdeye west.png" preview="assets/img/previews/hasanseyf-tower-05.webp" alt="Aerial view from the west" width=1175 height=850 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs birdeye south.png" alt="hs birdeye south">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs birdeye south.png" preview="assets/img/previews/hasanseyf-tower-06.webp" alt="Aerial view from the south" width=1600 height=1157 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs birdeye north.png" alt="hs birdeye north">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs birdeye north.png" preview="assets/img/previews/hasanseyf-tower-07.webp" alt="Aerial view from the north" width=1600 height=1157 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs yard.png" alt="hs yard">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs yard.png" preview="assets/img/previews/hasanseyf-tower-08.webp" alt="HasanSeyf Tower courtyard" width=1175 height=850 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs entrance.png" alt="hs entrance">
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs entrance.png" preview="assets/img/previews/hasanseyf-tower-09.webp" alt="HasanSeyf Tower entrance" width=1175 height=850 %}
 
-<img src="assets\img\portfolio\hasanseyf\hs farahzadi.png" alt="hs from farahzadi">
-
-<img src="assets\img\portfolio\hasanseyf\hs ext south.png" alt="hs ext south">
-
+{% include project-image.html src="assets/img/portfolio/hasanseyf/hs farahzadi.png" preview="assets/img/previews/hasanseyf-tower-10.webp" alt="View from Farahzadi Boulevard" width=1175 height=850 %}

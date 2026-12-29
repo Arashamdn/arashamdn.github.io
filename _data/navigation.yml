@@ -23,7 +23,8 @@ en: &DEFAULT_EN
       section: team
     - title: "Contact"
       section: contact
-    - title: "Curriculum Vitae"
+    - title: "CV"
+      label: "Curriculum Vitae (PDF)"
       url: assets/arashahmadianCV.pdf
 en-US:
   <<: *DEFAULT_EN

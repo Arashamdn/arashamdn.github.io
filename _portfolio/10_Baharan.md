@@ -1,27 +1,32 @@
 ---
-title: Baharan Villa
-subtitle: IMA Studio
-image: assets/img/portfolio/baharan/baharthumb.jpg
-alt: Shirts on a hanger
-
+title: "Baharan Villa"
+slug: baharan-villa
+year: "2019"
+discipline: "Architecture"
+subtitle: "IMA Studio"
+image: "assets/img/portfolio/baharan/baharthumb.jpg"
+image_width: 1702
+image_height: 1702
+alt: "A glazed bedroom beneath the rising roofline of Baharan Villa"
 caption:
-  title: Baharan Villa
-  subtitle: Architecture Design
-  thumbnail: assets/img/portfolio/baharan/baharthumb.jpg
+  subtitle: "A villa formed from two intersecting volumes"
+  thumbnail: "assets/img/previews/baharan-villa.webp"
+details:
+  Area: "630 m²"
+  Category: "Architecture Design, Fluid Forms"
+  Location: "Noshahr, Mazandaran, Iran"
 ---
 
-{:.list-inline}
+The ground floor of Baharan Villa forms a single cube. Above it, two rectangular volumes meet at right angles. This shift in geometry opens the upper floor to views across the site in several directions.
 
-- **Date:** 2019
-- **Area:** 630 sq.m 
-- **Category:** Architecture Design, Fluid Forms
-- **Location:** Noshahr, Mazandaran, Iran
+{% include project-image.html src="assets/img/portfolio/baharan/baharandp.jpg" alt="Baharan Design Process" width=1000 height=1633 %}
 
-Through being changed into one another, the ground floor cube into two orthogonal Cuboids (1st floor), the physical and formal challenge, parallel with ecological features and in the plan’s paradoxical relationship with the form has come into existence, and also due to the site’s openness and its inclusive outlook from all directions, the maximum expansion of it toward the interior has been accomplished in X,Y and Z axis.
+{% include project-image.html src="assets/img/portfolio/baharan/Exterior.jpg" alt="Baharan Exterior" width=1183 height=1184 %}
 
-<img src="assets/img/portfolio/baharan/baharandp.jpg" alt="Baharan Design Process">
-<img src="assets/img/portfolio/baharan/Exterior.jpg" alt="Baharan Exterior">
-<img src="assets/img/portfolio/baharan/intentr.jpg" alt="Baharan Interior Entrance">
-<img src="assets/img/portfolio/baharan/pool.jpg" alt="Baharan Pool">
-<img src="assets/img/portfolio/baharan/gf.jpg" alt="Baharan Ground Floor">
-<img src="assets/img/portfolio/baharan/first.jpg" alt="Baharan First Floor">
+{% include project-image.html src="assets/img/portfolio/baharan/intentr.jpg" alt="Baharan Interior Entrance" width=768 height=768 %}
+
+{% include project-image.html src="assets/img/portfolio/baharan/pool.jpg" alt="Baharan Pool" width=1024 height=1024 %}
+
+{% include project-image.html src="assets/img/portfolio/baharan/gf.jpg" alt="Baharan Ground Floor" width=1024 height=1024 %}
+
+{% include project-image.html src="assets/img/portfolio/baharan/first.jpg" alt="Baharan First Floor" width=1024 height=1024 %}

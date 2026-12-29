@@ -1,61 +1,40 @@
-<!-- Portfolio Grid -->
-{% if site.locale and site.locale != "" and site.locale != nil %}
-<section class="bg-light page-section" id="{{ site.data.sitetext[site.locale].portfolio.section | default: "portfolio" }}">
+{% assign text = site.data.sitetext[site.locale].portfolio | default: site.data.sitetext.portfolio %}
+{% assign projects = site.portfolio | sort: 'year' | reverse %}
+{% assign disciplines = projects | map: 'discipline' | compact | uniq | sort %}
+<section class="bg-light page-section portfolio" id="{{ text.section | default: 'portfolio' }}" aria-labelledby="portfolio-heading">
   <div class="container">
-    <div class="row">
-      <div class="col-lg-12 text-center">
-        <h2 class="section-heading text-uppercase">{{ site.data.sitetext[site.locale].portfolio.title | markdownify | default: "Portfolio" }}</h2>
-        <h3 class="section-subheading text-muted">{{ site.data.sitetext[site.locale].portfolio.text | markdownify }}</h3>
+    <div class="text-center">
+      <h2 class="section-heading text-uppercase" id="portfolio-heading">{{ text.title | default: 'Portfolio' | escape }}</h2>
+      <p class="section-subheading text-muted">{{ text.text | escape }}</p>
+      {% if disciplines.size > 1 %}
+      <div class="portfolio-filters" role="group" aria-label="Filter projects by discipline" hidden>
+        <button type="button" aria-pressed="true" data-filter="">All projects</button>
+        {% for discipline in disciplines %}
+        <button type="button" aria-pressed="false" data-filter="{{ discipline | escape }}">{{ discipline | escape }}</button>
+        {% endfor %}
       </div>
+      <span class="sr-only" role="status" id="project-count"></span>
+      {% endif %}
     </div>
+
     <div class="row">
-	{% for project in site.portfolio %}
-      <div class="col-md-4 col-sm-6 portfolio-item">
-        <a class="portfolio-link" data-toggle="modal" href="#p{{ forloop.index }}">
-          <div class="portfolio-hover">
-            <div class="portfolio-hover-content">
-              <i class="{{ site.data.style.portfolio-icon | default: "fas fa-plus fa-3x" }}"></i>
-            </div>
+      {% for project in projects %}
+      <div class="col-lg-4 col-sm-6 portfolio-item" data-discipline="{{ project.discipline | escape }}">
+        <a class="portfolio-link" id="project-{{ project.slug }}" href="{{ project.url | relative_url }}">
+          <div class="portfolio-cover">
+            <img src="{{ project.caption.thumbnail | default: project.image | relative_url }}" alt="" width="720" height="720" loading="lazy" decoding="async">
+            <span class="portfolio-hover" aria-hidden="true">
+              <i class="{{ site.data.style.portfolio-icon | default: 'fas fa-plus fa-3x' }}"></i>
+            </span>
           </div>
-          <img class="img-fluid" src="{{ project.caption.thumbnail }}" alt="">
+          <div class="portfolio-caption">
+            <span class="portfolio-meta">{{ project.discipline | escape }} · {{ project.year | escape }}</span>
+            <h3>{{ project.caption.title | default: project.title | escape }}</h3>
+            <p class="text-muted">{{ project.caption.subtitle | escape }}</p>
+          </div>
         </a>
-        <div class="portfolio-caption">
-          <h4>{{ project.caption.title }}</h4>
-          <p class="text-muted">{{ project.caption.subtitle }}</p>
-        </div>
       </div>
-	{% endfor %}
+      {% endfor %}
     </div>
   </div>
 </section>
-{% else %}
-<section class="bg-light page-section" id="{{ site.data.sitetext.portfolio.section | default: "portfolio" }}">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12 text-center">
-        <h2 class="section-heading text-uppercase">{{ site.data.sitetext.portfolio.title | markdownify | default: "Portfolio" }}</h2>
-        <h3 class="section-subheading text-muted">{{ site.data.sitetext.portfolio.text | markdownify }}</h3>
-      </div>
-    </div>
-    <div class="row">
-	{% for project in site.portfolio %}
-      <div class="col-md-4 col-sm-6 portfolio-item">
-        <a class="portfolio-link" data-toggle="modal" href="#p{{ forloop.index }}">
-          <div class="portfolio-hover">
-            <div class="portfolio-hover-content">
-              <i class="{{ site.data.style.portfolio-icon | default: "fas fa-plus fa-3x" }}"></i>
-            </div>
-          </div>
-          <img class="img-fluid" src="{{ project.caption.thumbnail }}" alt="">
-        </a>
-        <div class="portfolio-caption">
-          <h4>{{ project.caption.title }}</h4>
-          <p class="text-muted">{{ project.caption.subtitle }}</p>
-        </div>
-      </div>
-	{% endfor %}
-    </div>
-  </div>
-</section>
-{% endif %}
-{% include modals.html %}

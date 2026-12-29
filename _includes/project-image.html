@@ -1,0 +1,9 @@
+<figure class="project-image">
+  <a href="{{ include.src | relative_url | escape }}" target="_blank" rel="noopener" title="Open full-size image in a new tab">
+    <img src="{{ include.preview | default: include.src | relative_url | escape }}" alt="{{ include.alt | escape }}"
+      {% if include.width and include.height %}width="{{ include.width }}" height="{{ include.height }}"{% endif %}
+      {% if include.lead %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+    <span class="sr-only">Open full-size image in a new tab</span>
+    <i class="fas fa-search-plus" aria-hidden="true"></i>
+  </a>
+</figure>

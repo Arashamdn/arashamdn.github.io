@@ -1,0 +1,25 @@
+---
+layout: default
+---
+{% include nav.html %}
+{% capture return_url %}{{ '/' | relative_url }}#project-{{ page.slug }}{% endcapture %}
+<main class="project container">
+  <a class="project-back" href="{{ return_url }}"><span aria-hidden="true">←</span> Back to portfolio</a>
+  <article>
+    <header class="text-center">
+      <h1 class="text-uppercase">{{ page.title | escape }}</h1>
+      <p class="project-credit text-muted">{{ page.subtitle | escape }}</p>
+    </header>
+    {% include project-image.html src=page.image alt=page.alt width=page.image_width height=page.image_height lead=true %}
+    <dl class="project-details">
+      <dt>Year</dt><dd>{{ page.year | escape }}</dd>
+      {% for item in page.details %}
+      <dt>{{ item[0] | escape }}</dt><dd>{{ item[1] | escape }}</dd>
+      {% endfor %}
+    </dl>
+    <div class="project-body">{{ content }}</div>
+  </article>
+  <div class="text-center">
+    <a class="btn btn-primary" href="{{ return_url }}">Back to portfolio</a>
+  </div>
+</main>

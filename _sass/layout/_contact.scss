@@ -1,47 +1,24 @@
-// Styling for the contact section
-section#contact {
-  background-color: $gray-900;
-  background-image: url("#{$contact-image}");
-  background-repeat: no-repeat;
-  background-position: center;
-  .section-heading {
-    color: $white;
+.contact {
+  color: $white;
+  background: $gray-900 url("#{$contact-image}") center / cover no-repeat;
+  .contact-address {
+    font-size: 1.25rem;
+    overflow-wrap: anywhere;
+    text-decoration: underline;
+    &:focus, &:hover {
+      color: $white;
+    }
   }
-  .form-group {
-    margin-bottom: 25px;
-    input,
-    textarea {
-      padding: 20px;
-    }
-    input.form-control {
-      height: auto;
-    }
-    textarea.form-control {
-      height: 248px;
-    }
+  #email-draft {
+    max-width: 38rem;
+    margin: 1.5rem auto 0;
   }
   .form-control:focus {
     border-color: $primary;
-    box-shadow: none;
+    box-shadow: 0 0 0 3px rgba($primary, .4);
   }
-  ::-webkit-input-placeholder {
-    font-weight: 700;
-    color: $gray-400;
-    @include heading-font;
-  }
-  :-moz-placeholder {
-    font-weight: 700;
-    color: $gray-400;
-    @include heading-font;
-  }
-  ::-moz-placeholder {
-    font-weight: 700;
-    color: $gray-400;
-    @include heading-font;
-  }
-  :-ms-input-placeholder {
-    font-weight: 700;
-    color: $gray-400;
-    @include heading-font;
+  .btn {
+    margin-top: .5rem;
+    padding: .9rem 1.5rem;
   }
 }

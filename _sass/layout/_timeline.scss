@@ -29,7 +29,8 @@
       position: relative;
       float: right;
       width: 100%;
-      padding: 0 20px 0 100px;
+      padding-left: 100px;
+      overflow-wrap: anywhere;
       text-align: left;
       &:before {
         right: auto;
@@ -64,7 +65,7 @@
     }
     &.timeline-inverted > .timeline-panel {
       float: right;
-      padding: 0 20px 0 100px;
+        padding-left: 100px;
       text-align: left;
       &:before {
         right: auto;
@@ -87,12 +88,19 @@
     h4 {
       margin-top: 0;
       color: inherit;
+      @media (max-width: 575px) {
+        font-size: 1.15rem;
+      }
       &.subheading {
         text-transform: none;
       }
     }
   }
   .timeline-body {
+    a {
+      color: $gray-800;
+      text-decoration: underline;
+    }
     > ul,
     > p {
       margin-bottom: 0;
