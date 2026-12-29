@@ -31,8 +31,11 @@
  <div id="return"></div>
 </main>
 <header id="bar">
- <div class="location"><a class="identity" href="{{ '/' | relative_url }}" aria-label="Choose portfolio mode" title="Choose mode">{% include monogram.html %}</a><span id="place">Overview</span></div>
- <div class="tools"><button data-home title="Home" aria-label="Home"><svg viewBox="0 0 24 24" class="icon"><path d="M3 10.1 12 3l9 7.1V21h-6.3v-6.7H9.3V21H3Z"/></svg></button><button data-tool="menu" id="toggle" aria-haspopup="dialog">Menu <svg viewBox="0 0 26 20" class="icon"><path d="M1 6h24M1 14h24"/></svg></button></div>
+ <div class="location">
+  <button type="button" class="identity" data-home aria-label="Home" title="Home">{% include monogram.html %}</button>
+  <span id="place">Overview</span>
+ </div>
+ <button type="button" data-tool="menu" id="toggle" aria-haspopup="dialog">Menu <svg viewBox="0 0 26 20" class="icon"><path d="M1 6h24M1 14h24"/></svg></button>
 </header>
 <div id="guide"><svg viewBox="0 0 20 28"><rect x="2.5" y="1" width="15" height="25" rx="7.5"/><path d="M10 7v5"/></svg><span>Point and scroll to zoom</span></div>
 <dialog id="panel" aria-labelledby="modalName"></dialog>

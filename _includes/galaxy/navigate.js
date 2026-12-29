@@ -163,7 +163,7 @@ function resize () {
   resizeSpace();
   needsDraw = true;
   lastSkyZ = -1;
-  $('#guide span').textContent = coarse.matches ? 'Tap a section or swipe to zoom' : 'Point and scroll to zoom';
+  $('#guide span').textContent = coarse.matches ? 'Tap a section or swipe down to zoom in' : 'Point and scroll to zoom';
   if (panel.open) redrawPanel();
 }
 const pos = e => [e.clientX / W, e.clientY / H];
@@ -201,6 +201,7 @@ function pointerDown (e) {
     id: e.pointerId,
     started: false,
     slop: touch ? 12 : 4,
+    zoomPerPixel: (touch ? 1 : -1) / clamp(H * .64, 270, 760),
     button: touch ? e.target.closest('.star-system') : null
   };
   drag.button?.classList.add('pressed');
@@ -216,7 +217,7 @@ function pointerMove (e) {
     }
     if (drag.started) {
       ignoreClick = true;
-      moveBy((drag.last - e.clientY) / clamp(H * .64, 270, 760), drag.at);
+      moveBy((e.clientY - drag.last) * drag.zoomPerPixel, drag.at);
       drag.last = e.clientY;
     }
   } else if (e.pointerType !== 'touch' && !coarse.matches) {

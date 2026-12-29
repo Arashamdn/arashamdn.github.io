@@ -58,7 +58,7 @@ function menuMap () {
     return '<div class="menu-line"><button data-menu="' + key + '">' + model(key) + '<span>' + name + '</span></button><div class="branches">' +
       deep.map(d => '<button data-menu="' + key + '" data-child="' + d[0] + '">' + d[1] + '</button>').join('') + (key === 'about' ? '<button data-tool="experience">Experience</button>' : '') + '</div></div>';
   }).join('');
-  const hint = matchMedia('(pointer:coarse)').matches ? 'Tap a destination to focus. Swipe up to zoom in or down to go back.' : 'Point and scroll to zoom. Click a destination to focus. Scroll back to retrace your path.';
+  const hint = coarse.matches ? 'Tap a destination to focus. Swipe down to zoom in and up to zoom out.' : 'Point and scroll to zoom. Click a destination to focus. Scroll back to retrace your path.';
   panel.innerHTML = panelHead('Menu') + '<a class="simple-link" href="' + escapeHTML(SITE.simple) + '">Simple mode ' + icon('visit') + '</a><section class="tree">' + buttons + '</section><div class="help">' + hint + '</div>';
 }
 

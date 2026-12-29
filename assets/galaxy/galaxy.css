@@ -229,8 +229,7 @@ img {
 }
 
 .location,
-.tools,
-.tools button,
+#toggle,
 #guide,
 .links,
 .links a,
@@ -244,27 +243,21 @@ img {
   align-items: center
 }
 
-.tools,
+#toggle,
 .location {
   pointer-events: auto;
-  gap: clamp(18px, 2.1vw, 45px);
   text-shadow: 0 2px 6px black
 }
 
-.tools button {
+#toggle {
   min-height: 44px;
-  min-width: 32px;
   gap: 1em;
   justify-content: center
 }
 
-.tools .icon {
-  width: 21px;
+#toggle .icon {
+  width: 24px;
   height: 21px
-}
-
-.tools #toggle .icon {
-  width: 24px
 }
 
 .location {
@@ -281,12 +274,16 @@ img {
 }
 
 .identity {
-  width: clamp(42px, 3.35vw, 76px)
+  --logo-size: clamp(42px, 3.35vw, 76px);
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px
 }
 
 .identity svg {
   display: block;
-  width: 100%;
+  width: calc(var(--logo-size) * .8);
   opacity: .94
 }
 
@@ -1201,7 +1198,7 @@ dialog[open] {
   }
 
   .identity {
-    width: 38px
+    --logo-size: 38px
   }
 
   #place {
@@ -1217,17 +1214,12 @@ dialog[open] {
     padding-left: 12px
   }
 
-  .tools {
-    gap: 15px
-  }
-
-  .tools button {
+  #toggle {
     font-size: 14px;
     gap: 8px
   }
 
-  .tools .icon,
-  .tools #toggle .icon {
+  #toggle .icon {
     width: 19px;
     height: 20px
   }
@@ -1527,14 +1519,17 @@ dialog[open] {
   }
 
   .location,
-  .tools,
+  #toggle,
   .links,
   .group p,
   .contact-link {
     font-size: 13px
   }
 
-  .identity,
+  .identity {
+    --logo-size: 32px
+  }
+
   .round {
     width: 32px
   }
