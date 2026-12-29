@@ -3,7 +3,7 @@ title: "Twisting Tower"
 slug: twisting-tower
 year: "2020"
 disciplines: [Architecture, Research]
-subtitle: "Master's Thesis Project"
+subtitle: "Master’s Thesis Project"
 image: "assets/img/portfolio/thesis/thesis thumb.jpg"
 image_width: 850
 image_height: 850
@@ -12,41 +12,42 @@ caption:
   subtitle: "Double-skin façades and energy performance"
   thumbnail: "assets/img/previews/twisting-tower.webp"
 details:
-  Course: "Thesis Project, Master of Computational Architecture Design"
+  Course: "Master’s Thesis in Computational Architecture Design"
   Professor: "Prof. Mahmoud Golabchi"
-  Course Score: "3.8/4.0"
+  Course Score: "3.80/4.00"
+  Location: "Tehran, Iran"
 ---
 
-The Twisting tower project, aims to create a district focal point with accessible official-commercial spaces. To achieve this goal, the project should prioritize sustainability, legibility, skyline impact, and architectural technology. Sustainability is crucial, and strategies like green roofs and walls, renewable energy sources, and water conservation should be implemented. Legibility is important, and the building should be easy to understand and identifiable as a sign of the city's rich heritage. The impact of the project on the skyline should be carefully considered to ensure it complements the surrounding skyline. Finally, the project should leverage the latest advancements in construction materials and energy-efficient technologies.
+Twisting Tower combines accessible office and retail spaces in a proposed neighborhood landmark for Tehran. Its twisting form is designed to be easy to recognize, reflect the city’s heritage, and complement the skyline. The proposal calls for green roofs and walls, renewable energy, water conservation, and energy-efficient building materials and systems.
 
-{% include project-image.html src="assets/img/portfolio/thesis/thesis fire ref diag.jpg" alt="Thesis Fire Ref Diag" width=2237 height=1798 %}
+{% include project-image.html src="assets/img/portfolio/thesis/thesis fire ref diag.jpg" alt="Plan showing the fire refuge zones around the tower’s central core" width=2237 height=1798 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/thesis process.jpg" preview="assets/img/previews/twisting-tower-02.webp" alt="Thesis Process" width=3177 height=4362 %}
+{% include project-image.html src="assets/img/portfolio/thesis/thesis process.jpg" preview="assets/img/previews/twisting-tower-02.webp" alt="Sequence of design studies for Twisting Tower" width=3177 height=4362 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/thesis spatial diag.jpg" alt="Thesis Spatial Diag" width=1692 height=2202 %}
+{% include project-image.html src="assets/img/portfolio/thesis/thesis spatial diag.jpg" alt="Vertical distribution of the building’s functions alongside the tower profile" width=1692 height=2202 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/ii.jpg" preview="assets/img/previews/twisting-tower-04.webp" alt="Twisting Tower presentation sheet ii" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/ii.jpg" preview="assets/img/previews/twisting-tower-04.webp" alt="Design development and a nighttime view of the tower" width=4921 height=6890 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/iii.jpg" preview="assets/img/previews/twisting-tower-05.webp" alt="Twisting Tower presentation sheet iii" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/iii.jpg" preview="assets/img/previews/twisting-tower-05.webp" alt="Entrance lobby, floor plan, and vertical distribution of the program" width=4921 height=6890 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/iv.jpg" preview="assets/img/previews/twisting-tower-06.webp" alt="Twisting Tower presentation sheet iv" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/iv.jpg" preview="assets/img/previews/twisting-tower-06.webp" alt="Interior view, elevation, and floor plan showing fire refuge zones" width=4921 height=6890 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/v.jpg" preview="assets/img/previews/twisting-tower-07.webp" alt="Twisting Tower presentation sheet v" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/v.jpg" preview="assets/img/previews/twisting-tower-07.webp" alt="Twisting Tower against the Tehran skyline, with a section through the building" width=4921 height=6890 %}
 
-This research aims to develop a practical method for architects designing buildings with a double skin facade (DSF) to achieve an optimized functional facade. The process uses any CFD analysis software, with this example using "OpenFOAM" through the "Butterfly" plugin for "Grasshopper" on Rhinoceros platform. The study uses the Twist morphology to determine the optimal twist angle and cavity depth for the building's functionality during summer in Tehran.
+My thesis explored how architects can use computational fluid dynamics (CFD) to improve the performance of a double-skin façade. The study examined how the tower’s angle of rotation and the depth of the cavity between the two façade layers affect airflow during Tehran’s summer. The method can be used with different CFD software. For this study, I ran OpenFOAM through Butterfly, a Grasshopper plug-in for Rhino.
 
-To begin, the constant values are defined as the first step, since numerous parameters affect the functionality of a DSF system, and it is not rational to indicate all of them as flexible variables in the analysis. An optimal state is generated using ASHRAE Standards for comparison.
+Many variables affect airflow through a double-skin façade. To isolate the effects of rotation and cavity depth, I held the other parameters constant and used ASHRAE standards to establish a baseline for comparison.
 
-Rather than running an optimization operation, the study divides the acceptable angle range into seven distinct answers and searches for the best among them, and applies the same approach to cavity depth, dividing the acceptable range into five different possible answers.
+I selected seven rotation angles and five cavity depths within the ranges the design allowed. I then compared the performance of all 35 combinations.
 
-The analysis is conducted for each DSF zone (24 for each case) of each of the seven subject buildings with five different depths of cavity. The results show that the subject building with +60 degrees of twist is the overall best-performing one. A summary of all the results is provided in the table below.
+For each combination, I analyzed 24 zones of the façade. The tower with a +60° twist performed best overall. The table on the final presentation sheet summarizes the results.
 
 {% include project-image.html src="assets/img/portfolio/thesis/thesis dsf gh.png" preview="assets/img/previews/twisting-tower-08.webp" alt="Grasshopper model of the double-skin façade" width=4642 height=4980 %}
 
 {% include project-image.html src="assets/img/portfolio/thesis/thesis rotate build gh.png" preview="assets/img/previews/twisting-tower-09.webp" alt="Grasshopper definition for tower rotation" width=9632 height=2848 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/thesis rotate diag.jpg" preview="assets/img/previews/twisting-tower-10.webp" alt="Diagram of tower rotation angles" width=3519 height=895 %}
+{% include project-image.html src="assets/img/portfolio/thesis/thesis rotate diag.jpg" preview="assets/img/previews/twisting-tower-10.webp" alt="The seven tower rotations tested, from −90° to +90°" width=3519 height=895 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/vi.jpg" preview="assets/img/previews/twisting-tower-11.webp" alt="Twisting Tower presentation sheet vi" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/vi.jpg" preview="assets/img/previews/twisting-tower-11.webp" alt="Research method and the seven tower models used in the airflow study" width=4921 height=6890 %}
 
-{% include project-image.html src="assets/img/portfolio/thesis/vii.jpg" preview="assets/img/previews/twisting-tower-12.webp" alt="Twisting Tower presentation sheet vii" width=4921 height=6890 %}
+{% include project-image.html src="assets/img/portfolio/thesis/vii.jpg" preview="assets/img/previews/twisting-tower-12.webp" alt="Summer wind speeds for each tower rotation, with the +60° results highlighted" width=4921 height=6890 %}

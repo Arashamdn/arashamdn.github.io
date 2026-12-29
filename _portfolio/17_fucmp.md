@@ -1,42 +1,42 @@
 ---
-title: "Ferdowsi University of Mashhad Campus Masterplan"
+title: "Ferdowsi University of Mashhad Campus Master Plan"
 slug: ferdowsi-university
 year: "2013"
 disciplines: [Urban Design]
-subtitle: "FUCMP office"
+subtitle: "FUCMP Office"
 image: "assets/img/portfolio/fucmp/fucmpthumb.jpg"
 image_width: 2362
 image_height: 2362
-alt: "Cover of the Ferdowsi University campus masterplan report"
+alt: "Cover of the Ferdowsi University campus master plan report"
 caption:
   subtitle: "Campus planning and sustainable development"
   thumbnail: "assets/img/previews/ferdowsi-university.webp"
 details:
-  Category: "University Masterplan"
+  Category: "University Master Plan"
   Project Manager: "Hamed Kamelnia"
   Client: "Ferdowsi University of Mashhad"
   Project Area: "243.7 hectares"
   Location: "Mashhad, Khorasan, Iran"
 ---
 
-In 2011, Ferdowsi University Campus Master Plan (FUCMP) was established with the primary objective of creating an environmentally sustainable campus and promoting green development. The master plan programming, design, and implementation were divided into 14 chapters, which included basic studies, educational programming, spatial-physical cognition, university building identification, principles of university spaces design, world case study, spatial analysis of campus land uses, physical programming principles, campus design principles, transportation and traffic, campus signs, landscape and environment, passive defense, and building and construction details.
+The Ferdowsi University Campus Master Plan (FUCMP) project began in 2011 with the goal of creating a more sustainable campus in Mashhad. Its 14 chapters cover preliminary studies, academic planning, spatial and physical analysis, an inventory of university buildings, principles for designing university spaces, international case studies, land use, space planning, campus design, transportation and traffic, signage, landscape and environment, passive defense, and construction details.
 
-{% include project-image.html src="assets/img/portfolio/fucmp/conceptdiag.jpg" alt="FUCMP Concept Diagram" width=1680 height=1680 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/conceptdiag.jpg" alt="Diagram of the design principles for the Ferdowsi University campus" width=1680 height=1680 %}
 
-{% include project-image.html src="assets/img/portfolio/fucmp/img1.jpg" alt="FUCMP Image 1" width=1680 height=3158 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/img1.jpg" alt="Exploded diagram of the layers of the campus master plan" width=1680 height=3158 %}
 
-In recent years, Islamic countries have been emphasizing the importance of blending Islamic traditions with contemporary design principles in university architecture. Ferdowsi University of Mashhad's physical outlook is shaped by its value-oriented viewpoint and physical needs, which aim to improve the university's spatial needs while adhering to sustainable development of Iranian-Islamic architecture patterns. The physical programming places great emphasis on achieving green university status, resource conservation, and environmental improvement.
+The plan draws on Iranian and Islamic architectural traditions to meet the spatial needs of a contemporary university. Resource conservation and environmental quality guide decisions about how to use land and organize campus spaces.
 
-{% include project-image.html src="assets/img/portfolio/fucmp/GreenMetric.jpg" alt="FUCMP Green Metric" width=1680 height=1680 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/GreenMetric.jpg" alt="Diagram of UI GreenMetric sustainability criteria" width=1680 height=1680 %}
 
-{% include project-image.html src="assets/img/portfolio/fucmp/plan.jpg" alt="FUCMP Plan" width=1680 height=2081 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/plan.jpg" alt="Site plan of the university campus and its green spaces" width=1680 height=2081 %}
 
-{% include project-image.html src="assets/img/portfolio/fucmp/pondview.jpg" alt="FUCMP Pond View" width=1680 height=840 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/pondview.jpg" alt="Students beside the campus pond" width=1680 height=840 %}
 
-{% include project-image.html src="assets/img/portfolio/fucmp/sustainableideas.jpg" alt="FUCMP Sustainable Ideas" width=1680 height=1110 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/sustainableideas.jpg" alt="Sustainability strategies illustrated along a campus walkway" width=1680 height=1110 %}
 
-The design strategies for the FUCMP align with the UI GreenMetric World University Rankings (WUR) criteria, which include setting and infrastructures, energy and climate changes, waste management, water conservation, transportation, and education. The design team is determined to achieve these ambitious criteria by focusing on reducing environmental damages and promoting the use of renewable energies and green technologies.
+The design team used the UI GreenMetric World University Rankings as a framework for evaluating the campus. The criteria cover setting and infrastructure, energy and climate change, waste, water, transportation, and education. The plan emphasizes renewable energy and technologies that reduce environmental impact.
 
-[View the campus masterplan on Architizer](https://architizer.com/projects/ferdowsi-university-of-mashhad-campus-master-plan-1/)
+[View the campus master plan on Architizer](https://architizer.com/projects/ferdowsi-university-of-mashhad-campus-master-plan-1/)
 
-{% include project-image.html src="assets/img/portfolio/fucmp/birdeye.jpg" alt="FUCMP Bird's Eye View" width=1680 height=1064 %}
+{% include project-image.html src="assets/img/portfolio/fucmp/birdeye.jpg" alt="Aerial view of the proposed campus master plan" width=1680 height=1064 %}

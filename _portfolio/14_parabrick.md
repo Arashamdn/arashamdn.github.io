@@ -3,7 +3,7 @@ title: "Parametric Brick Wall"
 slug: parametric-brick-wall
 year: "2019"
 disciplines: [Research, Fabrication]
-subtitle: "Computational Design II coursework"
+subtitle: "Computational Design II Coursework"
 image: "assets/img/portfolio/parawall/thumb.jpg"
 image_width: 984
 image_height: 984
@@ -12,30 +12,30 @@ caption:
   subtitle: "Design and fabrication of an adjustable brick mold"
   thumbnail: "assets/img/previews/parametric-brick-wall.webp"
 details:
-  Course: "Computational Design II, Masters of Computational Design"
+  Course: "Computational Design II, Master’s Program in Computational Design"
   Category: "Product Design, Parametric Mold Design, Fabrication"
   Lecturer: "Dr. Ali Andaji"
   Course Score: "3.60/4.00"
 ---
 
-This project involves the use of parametric design techniques to create a brick wall that optimizes the amount of light and vision required in a given space. The process begins by modeling a simple wall in Rhino, which is then divided into smaller segments. Each segment is then assigned an optimized value, depending on the desired amount of light and vision required. This is achieved by using parametric bricks that can be manipulated to control the amount of openings in the wall, based on the tilt factor of each brick.
+The aim of this project was to balance daylight, views, and privacy in a brick wall. We modeled a simple wall in Rhino and divided it into sections. For each section, we set a target for how much light should pass through and how much of the space beyond should be visible.
 
-By using this approach, the final design is able to achieve an optimal balance between light, vision and privacy. The parametric bricks allow for a high degree of flexibility and customization, making it possible to fine-tune the design based on the specific needs of the space. This approach also enables the designer to explore a wide range of design options, and to quickly iterate and refine the design until the desired balance is achieved. Overall, this project demonstrates the power of parametric design techniques in creating customized and optimized solutions for architectural design challenges.
+Tilting the bricks changes the size of the openings between them. The parametric model let us compare different arrangements and adjust the angles in each section independently.
 
-{% include project-image.html src="assets/img/portfolio/parawall/walllong.jpg" preview="assets/img/previews/parametric-brick-wall-01.webp" alt="ParaWall Long Wall" width=3937 height=742 %}
+{% include project-image.html src="assets/img/portfolio/parawall/walllong.jpg" preview="assets/img/previews/parametric-brick-wall-01.webp" alt="Changes in the size of the openings along the brick wall" width=3937 height=742 %}
 
-After the design phase, the project moves to the fabrication stage, where a parametric mold for building bricks is created. The mold is designed with two moving sides that rotate on an axis, allowing for the production of bricks with two different angles on each side. This approach makes it possible to create highly customized bricks that can be used to construct walls with a high degree of flexibility and control over the amount of light and vision required. The team is able to successfully build the mold and produce a series of prototype bricks for the final presentation, demonstrating the effectiveness of the parametric design approach in creating a highly functional and adaptable architectural solution. This project highlights the importance of integrating design and fabrication processes, and demonstrates the potential for parametric design techniques to revolutionize the way we approach architectural design and construction.
+To fabricate the bricks, we built an adjustable mold with two sides that pivot independently. This allowed us to cast bricks with a different angle on each side. We used the mold to produce a series of prototypes for the final presentation.
 
-Here is a demonstration of the mold:
+The model below shows the mold with its two pivoting sides in place.
 
-{% include project-image.html src="assets/img/portfolio/parawall/mold.jpg" alt="ParaWall Mold" width=1612 height=1086 %}
+{% include project-image.html src="assets/img/portfolio/parawall/mold.jpg" alt="Adjustable mold with two pivoting sides" width=1612 height=1086 %}
 
-Here is a parametric exploded diagram of the mold.
+An exploded view shows how the parts fit together.
 
-{% include project-image.html src="assets/img/portfolio/parawall/mold exp iso.jpg" alt="ParaWall Mold Exploded Isometric View" width=2521 height=1846 %}
+{% include project-image.html src="assets/img/portfolio/parawall/mold exp iso.jpg" alt="Exploded isometric view of the mold and its moving parts" width=2521 height=1846 %}
 
-Here is the designed component for pushing the rotating walls into place.
+This component pushes the pivoting sides into position.
 
-{% include project-image.html src="assets/img/portfolio/parawall/pushercomponent.jpg" alt="ParaWall Pusher Component" width=1631 height=1469 %}
+{% include project-image.html src="assets/img/portfolio/parawall/pushercomponent.jpg" alt="Component that pushes the sides of the mold into position" width=1631 height=1469 %}
 
-{% include project-image.html src="assets/img/portfolio/parawall/resultwall.jpg" alt="ParaWall Resulting Wall" width=2578 height=1655 %}
+{% include project-image.html src="assets/img/portfolio/parawall/resultwall.jpg" alt="Model of the wall assembled from angled bricks" width=2578 height=1655 %}

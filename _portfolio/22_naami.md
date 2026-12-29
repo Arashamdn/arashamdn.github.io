@@ -3,7 +3,7 @@ title: "Naami Perfume Shop"
 slug: naami-perfume-shop
 year: "2023"
 disciplines: [Interiors]
-subtitle: "In cooperation with ABaD Architects"
+subtitle: "In collaboration with ABaD Architects"
 image: "assets/img/portfolio/naami/thumb.jpg"
 image_width: 1001
 image_height: 1001
@@ -18,28 +18,28 @@ details:
   Location: "Tehran, Iran"
 ---
 
-We undertook a remarkable interior design project for the Naami Sanati perfume store situated in Ava Center Mall, Tehran. Despite the spatial constraints of less than 40 sqm, the design ingeniously accommodates multiple functions: serving as a perfume shop, workshop, classroom, small office, and kitchen. A standout feature of the design is the custom-made furniture, notably the circular main table divided into 6 arcs. This innovative design allows for various configurations, adapting seamlessly to different uses within the compact space.
+We designed Naami Sanati’s perfume shop in Tehran’s Ava Center Mall to double as a workshop and classroom. The space measures less than 40 m² and also includes a small office and kitchen. The main display table is a circle made up of six curved sections that can be rearranged for different activities.
 
-{% include project-image.html src="assets/img/portfolio/naami/table.jpg" alt="Naami’s circular display table" width=1200 height=1799 %}
+{% include project-image.html src="assets/img/portfolio/naami/table.jpg" alt="Circular display table in front of wall-mounted perfume shelves" width=1200 height=1799 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/int1.jpg" alt="Interior 1" width=1800 height=1201 %}
+{% include project-image.html src="assets/img/portfolio/naami/int1.jpg" alt="Steel cabinetry and the fluted base of the display table" width=1800 height=1201 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/int2.jpg" alt="Interior 2" width=1200 height=1799 %}
+{% include project-image.html src="assets/img/portfolio/naami/int2.jpg" alt="Display table reflected in the mirrored wall" width=1200 height=1799 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/diag1.PNG" alt="diagram 1" width=1104 height=942 %}
+{% include project-image.html src="assets/img/portfolio/naami/diag1.PNG" alt="Isometric view of the curved table sections arranged in a winding line" width=1104 height=942 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/diag2.PNG" alt="diagram 2" width=1000 height=947 %}
+{% include project-image.html src="assets/img/portfolio/naami/diag2.PNG" alt="Alternative arrangement of the curved table sections" width=1000 height=947 %}
 
-The choice of materials played a pivotal role in enhancing both functionality and aesthetics. Steel, known for its durability and sleek appearance, was skillfully utilized throughout the furniture pieces, ensuring longevity and a modern aesthetic. Wall-height mirrors strategically placed on the walls not only serve a practical purpose by visually expanding the space but also contribute to a sense of openness and brightness within the interior. This aided us in our commitment to maximizing efficiency without compromising on design quality.
+We chose steel for the custom furniture because of its durability and clean finish. Full-height mirrors reflect light and make the narrow space feel wider.
 
-{% include project-image.html src="assets/img/portfolio/naami/perfume stand.jpg" alt="Perfume display stand" width=1200 height=1799 %}
+{% include project-image.html src="assets/img/portfolio/naami/perfume stand.jpg" alt="Perfume display stand beside the window" width=1200 height=1799 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/table2.jpg" alt="Modular display table at Naami" width=1800 height=1201 %}
+{% include project-image.html src="assets/img/portfolio/naami/table2.jpg" alt="Perfumes on the display table and wall shelves" width=1800 height=1201 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/table3.jpg" alt="Modular display table at Naami" width=1800 height=1201 %}
+{% include project-image.html src="assets/img/portfolio/naami/table3.jpg" alt="Overhead view of the six table sections arranged around a tree" width=1800 height=1201 %}
 
-The project's holistic approach is evident in the careful consideration given to each area's functionality. The incorporation of a small office room and kitchen alongside the main retail and workshop areas highlights our attention to detail in meeting diverse operational needs within a confined footprint. This multifaceted design not only optimizes the use of space but also creates a dynamic and inviting environment for both customers and staff alike, embodying Naami Sanati's brand ethos of innovation and practicality in everyday luxury.
+The office and kitchen give staff separate spaces to work while keeping the main floor available for customers, workshops, and classes.
 
-{% include project-image.html src="assets/img/portfolio/naami/office door.jpg" preview="assets/img/previews/naami-perfume-shop-09.webp" alt="Interior detail of Naami Perfume Shop" width=6965 height=5304 %}
+{% include project-image.html src="assets/img/portfolio/naami/office door.jpg" preview="assets/img/previews/naami-perfume-shop-09.webp" alt="Office door beside a wall of perfume bottles" width=6965 height=5304 %}
 
-{% include project-image.html src="assets/img/portfolio/naami/int3.jpg" alt="Interior 3" width=1500 height=1001 %}
+{% include project-image.html src="assets/img/portfolio/naami/int3.jpg" alt="Shop interior with the circular table facing the windows" width=1500 height=1001 %}

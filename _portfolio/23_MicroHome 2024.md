@@ -3,7 +3,7 @@ title: "MicroHome Competition 2024"
 slug: microhome-2024
 year: "2024"
 disciplines: [Architecture, Research]
-subtitle: "Architraz + Arxe co-op"
+subtitle: "Architraz + Arxe Co-op"
 image: "assets/img/portfolio/microhome/thumb.jpg"
 image_width: 1000
 image_height: 1000
@@ -17,29 +17,29 @@ details:
   Program: "Residential"
 ---
 
-Microchain is a blockchain-driven platform revolutionizing sustainable, affordable housing. By leveraging blockchain, Microchain transforms social capital into economic opportunities, fostering collaboration and democratic governance. Focusing on 25 square meter self-sufficient homes, Microchain encourages resource-sharing and co-building communal spaces, cultivating a cooperative spirit among members.
+Microchain is a proposal for a community of self-sufficient homes, each measuring 25 m². Residents would share resources and build communal spaces together. The proposed blockchain platform would let them pool funds and decide how to use them.
 
-{% include project-image.html src="assets/img/portfolio/microhome/render.jpg" alt="MicroHome Competition 2024 rendering" width=1130 height=788 %}
+{% include project-image.html src="assets/img/portfolio/microhome/render.jpg" alt="Rendering of a cluster of Microchain homes beside the water" width=1130 height=788 %}
 
-Kingspan, as a key sponsor and supplier, drives sustainable design solutions, strengthening Microchain's vision for an inclusive and eco-conscious future.
+Kingspan’s role as a sponsor and supplier supports the project’s focus on sustainable construction.
 
-{% include project-image.html src="assets/img/portfolio/microhome/sheet1.jpg" alt="MicroHome Competition 2024 presentation sheet 1" width=2000 height=1414 %}
+{% include project-image.html src="assets/img/portfolio/microhome/sheet1.jpg" alt="Overview of the Microchain community and its digital platform" width=2000 height=1414 %}
 
-The Microchain journey begins with a gamified experience in a Metaverse, where users design and customize their ideal homes. Blockchain ensures transparency, allowing microchainers to manage resources, make collective decisions, and allocate funds democratically.
+Residents would begin by designing their homes in a virtual world. They could then use the platform to manage shared resources, vote on proposals, and track how the community spends its funds.
 
-{% include project-image.html src="assets/img/portfolio/microhome/sheet2.jpg" alt="MicroHome Competition 2024 presentation sheet 2" width=2000 height=1414 %}
+{% include project-image.html src="assets/img/portfolio/microhome/sheet2.jpg" alt="Floor plan, sections, and construction details of a 25 m² home" width=2000 height=1414 %}
 
-IoT integration optimizes energy usage and resource allocation, while the interconnected network of smart homes embodies Microchain's commitment to an environmentally-conscious future.
+Internet of Things (IoT) technology would connect the homes, helping residents monitor energy use and manage shared resources.
 
-Microchain's fusion of technology and community-driven decision-making empowers individuals to collaboratively build affordable, eco-friendly homes, nurturing a sustainable and inclusive future.
+The aim is to make housing more affordable while giving residents a say in how their community develops.
 
-{% include project-image.html src="assets/img/portfolio/microhome/sheet3.jpg" alt="MicroHome Competition 2024 presentation sheet 3" width=2000 height=1414 %}
+{% include project-image.html src="assets/img/portfolio/microhome/sheet3.jpg" alt="Diagrams showing how the homes form a neighborhood" width=2000 height=1414 %}
 
-Microchain combines four systems.
+The proposal brings together four systems.
 
-1. **GameFi**: A blockchain-based gaming system that encourages user engagement through collection-based gameplay within a metaverse.
-2. **DAO**: A decentralized autonomous organization enabling democratic decision-making and community collaboration.
-3. **DeFi**: A decentralized finance infrastructure that supports transactions and various financial applications.
-4. **RealFi**: Real-world asset tokenization, connecting physical assets to the blockchain ecosystem.
+1. **GameFi** uses a collection-based game to engage residents in the virtual world.
+2. **DAO** stands for decentralized autonomous organization. It gives members a way to make decisions together.
+3. **DeFi**, or decentralized finance, supports transactions on the platform.
+4. **RealFi** links physical assets to the blockchain by representing them as digital tokens.
 
-{% include project-image.html src="assets/img/portfolio/microhome/sheet4.jpg" alt="MicroHome Competition 2024 presentation sheet 4" width=2000 height=1414 %}
+{% include project-image.html src="assets/img/portfolio/microhome/sheet4.jpg" alt="Exploded view of the shared spaces and systems connecting the homes" width=2000 height=1414 %}

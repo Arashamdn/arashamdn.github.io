@@ -8,25 +8,23 @@ background: grey
 	<h2 class="section-heading text-uppercase">Privacy Policy</h2>
 </div>
 
-This Privacy Policy describes how your personal information is collected, used, and shared when you visit {{ site.title }} (the “Site”).
+This privacy policy explains how we collect, use, and share personal information when you visit {{ site.title }}’s website.
 
 **PERSONAL INFORMATION WE COLLECT**
 
 {% if site.analytics.google %}
 
-Automatically Collected (Google Analytics):
+**Information collected automatically through Google Analytics**
 
-When you visit the Site, we automatically receive information about your device from your browser, such as your IP address. As you browse the Site, we also collect information about how you interact with the Site. We refer to this automatically-collected information as “Device Information”.
+When you visit this website, your browser automatically sends us information about your device, including your IP address. We also collect information about how you use the website. We refer to this information as “device information.”
 
-We collect Device Information using cookies. “Cookies” are data files that are placed on your device. For more information about cookies and how to disable them, visit http://www.allaboutcookies.org.
+We collect device information using cookies, which are data files stored on your device. To learn more about cookies and how to disable them, visit [All About Cookies](http://www.allaboutcookies.org).
 
-We do this using Google Analytics: <https://www.google.com/intl/en/policies/privacy/>.
-
-You can opt-out of Google Analytics here: <https://tools.google.com/dlpage/gaoptout>.
+We use Google Analytics to collect this information. You can read [Google’s privacy policy](https://www.google.com/intl/en/policies/privacy/) or [opt out of Google Analytics](https://tools.google.com/dlpage/gaoptout).
 
 {% else %}
 
-We do not collect any data about you or use any cookies.
+We do not collect data about you or use cookies.
 
 {% endif %}
 
@@ -36,4 +34,4 @@ We may update this privacy policy from time to time for personal, operational, l
 
 **CONTACT US**
 
-For more information about our privacy practices or if you have questions, please contact us by email at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
+If you have questions about our privacy practices, please email us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.

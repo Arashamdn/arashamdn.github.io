@@ -4,8 +4,9 @@
     <div class="row">
       <div class="col-lg-8 mx-auto">
         <h2 class="section-heading text-uppercase text-center">{{ about.title | escape }}</h2>
-        {% if about.text != blank %}
-          <p class="section-subheading text-muted text-center">{{ about.text | escape }}</p>
+        {% assign subtitle = about.text | strip %}
+        {% if subtitle != "" %}
+          <p class="section-subheading text-muted text-center">{{ subtitle | escape }}</p>
         {% endif %}
         <div class="large text-muted">{{ about.body | markdownify }}</div>
       </div>

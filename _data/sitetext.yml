@@ -22,14 +22,14 @@ en: &DEFAULT_EN
     section: services
     list:
       - title: "Architecture"
-        desc: "My work with architectural studios in Iran ranges from interior renovations to office towers and university masterplans."
+        desc: "My work with architectural studios in Iran ranges from interior renovations to office towers and university master plans."
         icon: fas fa-compass-drafting #find more at https://fontawesome.com/icons
       - title: "Computational Design"
-        desc: "I use parametric models to study daylight, views and airflow, and to develop components for fabrication."
+        desc: "I use parametric models to study daylight, views, and airflow. I also use them to prepare building components for fabrication."
         icon: fas fa-laptop
 #      - title: "[Markdown](https://en.wikipedia.org/wiki/Markdown)"
       - title: "Teaching"
-        desc: "I have taught design software and worked as a teaching assistant on university courses since my student days."
+        desc: "I’ve taught design software and worked as a teaching assistant in university courses since I was a student."
         icon: fas fa-chalkboard-user
 
   portfolio:
@@ -44,82 +44,82 @@ en: &DEFAULT_EN
     # left is the default
     #start_align: "left"
     events:
-      - title: "High school, mathematics and physics"
-        year: "2008-2011"
-        desc: "[National Organization for Development of Exceptional Talents](https://en.wikipedia.org/wiki/Sampad) – **Hasheminejad High School** <br>Mashhad"
+      - title: "High School Studies in Mathematics and Physics"
+        year: "2008–2011"
+        desc: "**Hasheminejad High School**, Mashhad<br>[National Organization for Development of Exceptional Talents](https://en.wikipedia.org/wiki/Sampad)"
         image: assets/img/timeline/nodet.png
-        alt: nodet logo
+        alt: "NODET logo"
         align: left
       - title: "BSc in Architectural Engineering"
-        year: "2011-2016"
-        desc: "**Ferdowsi University** of Mashhad"
+        year: "2011–2016"
+        desc: "**Ferdowsi University of Mashhad**"
         image: assets/img/timeline/faru.jpg
-        alt: faculty of architecture and urbanism
+        alt: "Planted atrium at the Faculty of Architecture and Urbanism"
         align: left
-      - title: "Ferdowsi University Campus Masterplan Office"
-        year: "2013-2015"
-        desc: "I started my first job as a junior architect after the fifth semester of my bachelor’s degree."
+      - title: "Ferdowsi University Campus Master Plan Office"
+        year: "2013–2015"
+        desc: "After my fifth semester as an undergraduate, I started my first job as a junior architect on the campus master plan."
         image: assets/img/timeline/fucmpoffice.jpg
         align: right
-        alt: FUCMP office
+        alt: "Campus model on the worktable in the master plan office"
       - title: "KCW Group"
-        year: "2015-2016"
-        desc: "I had the opportunity to work as an architect under the guidance of Dr. Hamed Kamelnia, founder of KCW office, who also served as my supervisor for my bachelor's final project."
+        year: "2015–2016"
+        desc: "I worked as an architect under Dr. Hamed Kamelnia, founder of KCW Group. He also supervised my final undergraduate design project."
         image: assets/img/timeline/kcw.jpg
-        alt: KCW group
+        alt: "The KCW team gathered around a table"
         align: right
       - title: "Master of Computational Architecture Design"
-        year: "2017-2020"
-        desc: "**[Pars University](https://pu.ac.ir/en)** of Architecture and Arts - Tehran"
+        year: "2017–2020"
+        desc: "**[Pars University of Architecture and Arts](https://pu.ac.ir/en)**, Tehran"
         image: assets/img/timeline/pars.jpg
-        alt:
+        alt: "Geometric canopy at the entrance to Pars University"
         align: left
       - title: "Studio IMA"
-        year: "2018-2020"
-        desc: "During my three-year tenure as an architect, I had the privilege of working alongside Meisam Dadfarmay, the principal architect of the studio. As the only other architect on the team, I was entrusted with significant responsibilities and had the opportunity to contribute to various projects during my time there."
+        year: "2018–2020"
+        desc: "For three years, I worked alongside Meisam Dadfarmay, the studio’s principal architect. As the only other architect on the team, I took on a wide range of design responsibilities."
         image: assets/img/timeline/ima.jpg
-        alt:
+        alt: "A design workstation at Studio IMA"
         align: right
       - title: "UARC Architecture Studio"
-        year: "2021-2023"
-        desc: "Established in 1990, the **Urban Planning and Architecture Research Center of Iran** serves as a dynamic architecture studio and a pioneering research hub. As a member of this esteemed organization, I have had the privilege of leading the design of numerous projects. Subsequently, I collaborate with our expert consultants to enhance our designs and ensure the highest standards of excellence."
+        year: "2021–2023"
+        desc: "Founded in 1990, the **Urban Planning and Architecture Research Center of Iran** combines architectural practice with research. I led the design of several projects and worked with consultants to refine the proposals."
         image: assets/img/timeline/uarc.jpg
-        alt:
+        alt: "Group portrait of the UARC team in the studio"
         # you can enforce the alignment
         align: right
       - title: "Securities and Exchange Organization of Iran"
         year: "2022–present"
         desc: "I have worked as an architectural consultant with the building engineering team since the summer of 2022."
         image: assets/img/timeline/SEO.png
-        alt:
+        alt: "Securities and Exchange Organization of Iran logo"
         align: right
-      - title: "Architraz + Arxe Coop."
+      - title: "Architraz + Arxe Co-op"
         year: "2023–2026"
-        desc: "I joined the team as a **Senior Architect** when Architraz and Arxe merged in early 2023. I worked on architectural projects and competitions at a range of scales until 2026."
+        desc: "When Architraz and Arxe merged in early 2023, I joined the team as a **senior architect**. I worked on projects and competition entries at a range of scales until 2026."
         image: assets/img/timeline/architraz.jpg
-        alt:
+        alt: "Architraz logo"
         align: right
       - title: "PhD in Computational Architecture and Technology"
         year: "2023–present"
-        desc: "I’m a PhD candidate at the **[University of Tehran](https://finearts.ut.ac.ir/en/home)**, College of Fine Arts, under the supervision of Professor Mahmoud Golabchi."
+        desc: "I’m a PhD candidate in the College of Fine Arts at the **[University of Tehran](https://finearts.ut.ac.ir/en/home)**. My supervisor is Professor Mahmoud Golabchi."
         image: assets/img/timeline/ut.png
-        alt:
+        alt: "University of Tehran emblem"
         align: left
       - title: "ABaD Architects"
         year: "2026–present"
         desc: "I joined ABaD Architects in 2026 and continue to work with the studio."
         image: assets/img/previews/abad.webp
-        alt: ""
+        alt: "ABaD Architects logo"
         align: right
-    end: "the journey <br> continues..."
+    end: "The journey<br>continues…"
 
   about:
     title: "About Me"
     text: ""
     body: |
-      I’m an architect and computational designer. I began working on the Ferdowsi University campus masterplan while studying architecture in Mashhad. Since then, my work has ranged from the layout of a small perfume shop to the façades of high-rise office buildings.
+      I’m an architect and computational designer. I began working on the Ferdowsi University campus master plan while studying architecture in Mashhad. Since then, my work has ranged from the layout of a small perfume shop to the façades of high-rise office buildings.
 
-      I’m interested in how a design moves from a digital model to a physical building. My projects include studies of airflow in double-skin façades, molds for casting angled bricks and panels for a backlit steel staircase.
+      I’m interested in how a design moves from a digital model to a physical building. My projects include studies of airflow in double-skin façades, molds for casting angled bricks, and panels for a backlit steel staircase.
 
       I’m currently a PhD candidate in Computational Architecture and Technology at the University of Tehran. My doctoral supervisor is Professor Mahmoud Golabchi. I began my doctoral studies in 2023 after completing my master’s in computational architecture design at Pars University.
     section: about
@@ -127,10 +127,10 @@ en: &DEFAULT_EN
   clients:
     section: clients
     list:
-      - title: "FUCMP office"
+      - title: "FUCMP Office"
         url: https://architizer.com/firms/hamed-kamelnia/
         logo: assets/img/clients/fucmp.jpg
-      - title: "KCW group"
+      - title: "KCW Group"
         url: https://www.hkamelnia.ir/
         logo: assets/img/clients/kcw.jpg
       - title: "Studio IMA"
@@ -153,11 +153,11 @@ en: &DEFAULT_EN
         logo: assets/img/clients/ryra.jpg
 
   team:
-    title: "MENTORS"
+    title: "Mentors"
     section: team
     people:
       - name: "Prof. Mahmoud Golabchi"
-        role: "Prof. Golabchi is a renowned academic figure in the field of architecture, currently serving as the head of UNESCO Chair Program in Architecture. He is credited with introducing computational design as an academic subject in Iran and has authored over 20 books on architectural technology and computational design. As the founder of Pars University of Architecture and Arts, he has established a leading institution for studying the subject at the masters level in the country."
+        role: "Professor Golabchi heads the UNESCO Chair Program in Architecture. He is credited with introducing computational design as an academic subject in Iran and has written more than 20 books on architectural technology and computational design. He founded Pars University of Architecture and Arts, where students can study computational design at the master’s level."
         image: assets/img/team/MGolabchi.jpg
         social:
           - url: https://golabchi.com/en/home/
@@ -165,7 +165,7 @@ en: &DEFAULT_EN
           - url: https://pu.ac.ir/en/content/?id=1
             icon: fas fa-graduation-cap
       - name: "Dr. Hamed Kamelnia"
-        role: "Dr. Kamelnia is a distinguished academic and professional in the field of architecture, serving as the Dean of the Faculty of Architecture at Ferdowsi University. He has authored books on various subjects, including educational space design and the history of architecture. He is the founder of KCW Group, an architectural and urban design firm that has made significant contributions to the field. As the project manager of the Ferdowsi University campus masterplan, he has helped shape the future of the university."
+        role: "Dr. Kamelnia is dean of the Faculty of Architecture at Ferdowsi University of Mashhad. He has written books on the design of educational spaces and the history of architecture. He founded KCW Group, an architecture and urban design firm, and managed the university’s campus master plan project."
         image: assets/img/team/hkamelnia.jpg
         social:
           - url: https://www.hkamelnia.ir/
@@ -175,7 +175,7 @@ en: &DEFAULT_EN
           - url: https://www.instagram.com/hamedkamelnia/
             icon: fab fa-instagram
       - name: "Dr. Fariborz Dolatabadi"
-        role: "Dr. Dolatabadi is a distinguished academic and professional in the fields of architecture and urban planning. He is the founder of the Urban Planning and Architecture Research Center of Iran and currently serves as the Dean of the Faculty of Architecture at Azad University West Tehran Branch.<br> Dr. Dolatabadi has made significant contributions to the field through his numerous published papers and books. His expertise and dedication have helped shape the direction of the industry in Iran."
+        role: "Dr. Dolatabadi is an architect and urban planner who founded the Urban Planning and Architecture Research Center of Iran. He is dean of the Faculty of Architecture at the West Tehran Branch of Azad University and has published numerous books and papers on architecture and urban planning."
         image: assets/img/team/fdolatabadi.jpg
         social:
           - url: https://uarc.org.ir/
@@ -183,7 +183,7 @@ en: &DEFAULT_EN
           - url: https://faculty.wtiau.ac.ir/fariborz-dolatabadi/en
             icon: fas fa-graduation-cap
       - name: "Dr. Ali Andaji"
-        role: "Dr. Andaji holds a Ph.D. in Architecture from the University of Tehran, where he has been a guest lecturer since 2008 and a tutor at FabLab workshops. His researches focus on architectural design optimization utilizing genetic algorithms. Ali is the co-author of 'Digital Architecture', a Persian sourcebook from UT press, and has been the CEO of ContemporARchitectURbanDesigners ltd (CAUD), co-founded by him in 2011. He has been a lecturer at University of Tehran and Pars University since 2008"
+        role: "Dr. Andaji holds a PhD in architecture from the University of Tehran, where he has also taught FabLab workshops. He has lectured at the University of Tehran and Pars University since 2008. His research focuses on using genetic algorithms to optimize architectural designs. He co-wrote <em>Digital Architecture</em>, a Persian-language reference book published by the University of Tehran Press. He is CEO of ContemporARchitectURbanDesigners Ltd. (CAUD), which he co-founded in 2011."
         image: assets/img/team/aandaji.jpg
         social:
           - url: https://www.instagram.com/aliandaji/
@@ -193,7 +193,7 @@ en: &DEFAULT_EN
           - url: https://www.linkedin.com/in/ali-andaji-garmaroodi-18705b58/
             icon: fab fa-linkedin-in
       - name: "Dr. Ramtin Haghnazar"
-        role: "Dr. Haghnazar is a member of the Biodesign Research Group at Virginia Tech University and co-founder of Dahi Studio. With a decade of experience in fabrication-oriented design and modeling, he has worked as a computational designer on international projects in various cities. Dahi Studio also established a digital fabrication laboratory, Digital Craft House, as a private venture located at the University of Art, Tehran, where he was the co-director."
+        role: "Dr. Haghnazar is a member of the Biodesign Research Group at Virginia Tech and a co-founder of Dahi Studio. He has a decade of experience in design and modeling for fabrication and has worked on international projects as a computational designer. He also co-directed Digital Craft House, a private digital fabrication lab that Dahi Studio established at the University of Art in Tehran."
         image: assets/img/team/RamtinH.jpg
         social:
           - url: https://www.dahistudio.com/
@@ -203,7 +203,7 @@ en: &DEFAULT_EN
           - url: https://www.linkedin.com/in/ramtin-haghnazar-1a2ab83b
             icon: fab fa-linkedin-in
       - name: "Meisam Dadfarmay"
-        role: "Meisam Dadfarmay is a talented architect and the principal of Studio IMA. He gained recognition for his work on the Sarv Office Building project before leaving Iran to pursue further studies. Currently, he is a student at Pennsylvania State University, where he continues to expand his expertise in the field of architecture. His dedication to advancing his knowledge and skills has allowed him to become a leading figure in the industry."
+        role: "Meisam Dadfarmay is the principal architect of Studio IMA. He gained recognition for his work on the Sarv Office Building before leaving Iran to pursue further studies in architecture at Pennsylvania State University."
         image: assets/img/team/meisamd.jpeg
         social:
           - url: https://studioima.com
@@ -213,7 +213,7 @@ en: &DEFAULT_EN
           - url: https://www.linkedin.com/in/meisam-dadfarmay-b30b33250/
             icon: fab fa-linkedin-in
       - name: "Kaveh Mehrabani"
-        role: "Kaveh Mehrabani was versatile and creative. He studied architecture at the Architectural Association (AA) in London from 1972 to 1975 and later served as a faculty member from 1980 to 1991. He was editor-in-chief of the magazine ‘Architect’ in Iran for several editions. Sadly, in early 2023, Kaveh passed away leaving behind a legacy that will inspire future generations."
+        role: "Kaveh Mehrabani studied architecture at the Architectural Association in London from 1972 to 1975 and taught there from 1980 to 1991. In Iran, he served as editor-in-chief of <em>Architect</em> magazine for several issues. He passed away in early 2023, leaving a legacy that continues to inspire younger architects."
         image: assets/img/team/kavehm.jpg
         social:
           - url: http://kavehmehrabani.com/index.php/sample-page/
@@ -223,7 +223,7 @@ en: &DEFAULT_EN
           - url: https://www.linkedin.com/in/kaveh-mehrabani-80285480/
             icon: fab fa-linkedin-in
       - name: "Saeid Hashemi"
-        role: "Saeid Hashemi is a co-founder Arxe Co-op, an architecture studio based in Tehran. Saeid is a University of Tehran graduate in Architecture and holds a master's degree as well. He is a capable project manager and architect who has lead the Arxe team as an architect in many projects."
+        role: "Saeid Hashemi is a co-founder of Arxe Co-op, an architecture studio in Tehran. He studied architecture at the University of Tehran and holds a master’s degree. As an architect and project manager, he has led the Arxe team on numerous projects."
         image: assets/img/team/SaeidH.jpg
         social:
           - url: https://www.instagram.com/s.saeid.hashemi/
@@ -234,7 +234,7 @@ en: &DEFAULT_EN
 
   contact:
     title: "Contact Me"
-    text: "Write a draft here, then review and send it in your email app."
+    text: "Draft your message here. You can review it and send it in your email app."
     section: contact
     subject: "Subject"
     message: "Message"

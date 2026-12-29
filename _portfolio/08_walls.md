@@ -3,7 +3,7 @@ title: "The Walls — Narenjestan Office Building"
 slug: narenjestan
 year: "2020"
 disciplines: [Architecture]
-subtitle: "IMA Studio"
+subtitle: "Studio IMA"
 image: "assets/img/portfolio/narenjestan/thumbnnarenj.jpg"
 image_width: 850
 image_height: 850
@@ -13,27 +13,28 @@ caption:
   subtitle: "Shaping office volumes for daylight and views"
   thumbnail: "assets/img/previews/narenjestan.webp"
 details:
-  Area: "2100 m²"
+  Area: "2,100 m²"
   Category: "Architectural Competition, Concept Design"
   Program: "Office Building"
   Location: "Tehran, Iran"
 ---
 
-The main concept of this project is based on combining different elements, such as using light (north and south) and the view of the city or northern mountains of Tehran equally for all units and forming the architectural design in harmony with the structure. In addition, the idea of the project is to change the scale of high-rise buildings into multi-volumes, which are connected by a central core.
-The walls made of structural grids in the basement floors have elongated to upper levels and formed office volumes. The walls made of structural grade in the basement floors elongate office volumes in upper levels. In addition, Layered walls have moved north and south, creating different views, lighting, and shading in the dense urban area. On the east and west side, better lighting is provided due to the creation of two voids. The roof of the highest level and commercial center is designed as a roof garden in order to serve the office units.
+The design breaks the high-rise office building into a series of smaller volumes linked by a central core. The aim was to give each office equal access to light from the north and south and a view of the city or the mountains north of Tehran.
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/birdeyenarenj.jpg" alt="Narenjestan Bird's Eye View" width=2048 height=1151 %}
+The walls follow the structural grid of the basement and extend upward to define the office volumes. Shifting the walls north and south creates a variety of views and patterns of light and shade on this dense urban site. Two openings bring additional daylight into the building from the east and west. Roof gardens on the top floor and above the commercial center give office staff access to outdoor space.
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/dpnarenj.jpg" alt="Narenjestan Design Process Diagram" width=2048 height=1410 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/birdeyenarenj.jpg" alt="Aerial view of the Narenjestan Office Building in its urban setting" width=2048 height=1151 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/ideanarenj.jpg" alt="Narenjestan Idea" width=2048 height=829 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/dpnarenj.jpg" alt="Six steps in the development of the building’s staggered volumes" width=2048 height=1410 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/extnarenj.jpg" alt="Narenjestan Exterior View" width=1782 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/ideanarenj.jpg" alt="Diagram showing how the walls shift to admit daylight" width=2048 height=829 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/firstnarenj.jpg" alt="Narenjestan First Floor Plan" width=1436 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/extnarenj.jpg" alt="Street view of the glazed façade between projecting walls" width=1782 height=2560 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/gfnarenj.jpg" alt="Narenjestan Ground Floor Plan" width=1436 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/firstnarenj.jpg" alt="First-floor plan of the Narenjestan Office Building" width=1436 height=2560 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/roofpnarenj.jpg" alt="Narenjestan Roof Plan" width=1436 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/gfnarenj.jpg" alt="Ground-floor plan showing the entrance and planted areas" width=1436 height=2560 %}
 
-{% include project-image.html src="assets/img/portfolio/narenjestan/twopointnarenj.jpg" alt="Narenjestan Two-Point Perspective View" width=1792 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/narenjestan/roofpnarenj.jpg" alt="Roof plan showing the staggered walls" width=1436 height=2560 %}
+
+{% include project-image.html src="assets/img/portfolio/narenjestan/twopointnarenj.jpg" alt="Corner view of the building at dusk" width=1792 height=2560 %}

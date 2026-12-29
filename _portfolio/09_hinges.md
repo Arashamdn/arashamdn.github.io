@@ -3,7 +3,7 @@ title: "The Hinge Villa"
 slug: the-hinge
 year: "2020"
 disciplines: [Architecture]
-subtitle: "IMA Studio"
+subtitle: "Studio IMA"
 image: "assets/img/portfolio/hinge/thumbhinge.jpg"
 image_width: 1536
 image_height: 1536
@@ -19,19 +19,20 @@ details:
   Program: "Villa"
 ---
 
-The concept for this villa was primarily based on both the context and the specific location of the site. The final design was the result of the decision to retain all the existing trees on the site, and to provide the best views possible to the features of the natural surroundings, such as the mountains, a river, and a nearby dam.
-As the requirement was to provide four private living quarters within the villa, each unit was oriented in order to achieve a unique view. The floors are to be supported by cylindrical structures that would also contain the vertical access routes. Moreover, the rotations of the units provide for separate green terraces at each floor, as well as a shared swimming pool and gym at the uppermost level. The exterior would consist of openable louvres to allow extended views and the control of sunlight.
+Two decisions shaped the villa’s design in Lavasan. The first was to keep every existing tree on the site. The second was to give each of the four private living quarters a distinct view of the surrounding landscape, which includes mountains, a river, and a nearby dam.
 
-{% include project-image.html src="assets/img/portfolio/hinge/art.jpg" alt="Hinge Art" width=1024 height=833 %}
+Cylindrical cores support the floors and provide access between levels. Rotating the living quarters around these cores creates a separate planted terrace on each floor. The residents share a swimming pool and gym on the top level. Adjustable louvers let them control sunlight and open up views.
 
-{% include project-image.html src="assets/img/portfolio/hinge/dpdiag.jpg" alt="Hinge Design Process Diagram" width=2048 height=1092 %}
+{% include project-image.html src="assets/img/portfolio/hinge/art.jpg" alt="Abstract painting of overlapping forms rotating around circular joints" width=1024 height=833 %}
 
-{% include project-image.html src="assets/img/portfolio/hinge/exploded.jpg" alt="Hinge Exploded View" width=2304 height=2560 %}
+{% include project-image.html src="assets/img/portfolio/hinge/dpdiag.jpg" alt="Diagrams showing how trees and views inform the orientation of the living quarters" width=2048 height=1092 %}
 
-{% include project-image.html src="assets/img/portfolio/hinge/ext1.jpg" alt="Hinge Exterior View 1" width=1024 height=1024 %}
+{% include project-image.html src="assets/img/portfolio/hinge/exploded.jpg" alt="Exploded view of the four living quarters and their cylindrical supports" width=2304 height=2560 %}
 
-{% include project-image.html src="assets/img/portfolio/hinge/ext2.jpg" alt="Hinge Exterior View 2" width=2048 height=1266 %}
+{% include project-image.html src="assets/img/portfolio/hinge/ext1.jpg" alt="Cantilevered upper level above the entrance" width=1024 height=1024 %}
 
-{% include project-image.html src="assets/img/portfolio/hinge/ext3.jpg" alt="Hinge Exterior View 3" width=1024 height=1024 %}
+{% include project-image.html src="assets/img/portfolio/hinge/ext2.jpg" alt="Horizontal bands of louvers around the curved façade" width=2048 height=1266 %}
 
-{% include project-image.html src="assets/img/portfolio/hinge/intpool.jpg" alt="Hinge Interior Pool View" width=2048 height=1266 %}
+{% include project-image.html src="assets/img/portfolio/hinge/ext3.jpg" alt="The villa’s rounded volumes seen from the street corner" width=1024 height=1024 %}
+
+{% include project-image.html src="assets/img/portfolio/hinge/intpool.jpg" alt="Indoor pool overlooking a curved screen of louvers" width=2048 height=1266 %}
